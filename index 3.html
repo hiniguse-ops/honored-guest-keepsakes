@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honored Guest Keepsakes | Guest Loyalty</title>
+<meta name="description" content="Branded guest gifts, personalized appreciation, membership points and digital loyalty solutions for hospitality businesses.">
+<style>
+:root{
+  --navy:#142b3b;--navy2:#203f50;--teal:#2b7774;--gold:#c89b54;--cream:#f7f4ed;
+  --paper:#fff;--ink:#20303a;--muted:#687780;--line:#e5e8e6;--soft:#edf4f2;
+  --shadow:0 18px 50px rgba(20,43,59,.09);--radius:20px;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:#fbfaf7;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+button,input,select,textarea{font:inherit} button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+.topbar{background:var(--navy);color:#d9e4e5;padding:9px 6%;font-size:12px;letter-spacing:.07em;text-align:center}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:.01em}
+.brandmark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--gold),#ecd8ae);display:grid;place-items:center;color:var(--navy);font-family:Georgia,serif;font-size:24px}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.navlinks{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.navlinks button{border:0;background:transparent;color:#52636c;padding:10px 13px;border-radius:99px;font-size:13px;font-weight:700}
+.navlinks button.active,.navlinks button:hover{background:var(--soft);color:var(--teal)}
+.lang-switch{display:flex;align-items:center;gap:4px;margin-left:8px;padding:3px;border:1px solid var(--line);border-radius:99px;background:#fff}
+.lang-switch button{padding:7px 10px!important;font-size:11px!important}
+.lang-switch button.selected{background:var(--navy);color:#fff}
+[lang="am"] body{line-height:1.7}
+[lang="am"] h1,[lang="am"] h2,[lang="am"] h3{line-height:1.3}
+@media(max-width:800px){.lang-switch{margin-left:0}}
+main{max-width:1200px;margin:auto;padding:35px 24px 80px}
+.page{display:none;animation:fade .25s ease}.page.active{display:block}
+@keyframes fade{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:36px;align-items:center;padding:45px 0 55px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--teal);font-weight:800}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.12}
+h1{font-size:clamp(42px,5.6vw,68px);margin:15px 0 20px;letter-spacing:-.04em}
+h2{font-size:clamp(30px,4vw,43px);margin:8px 0 14px}
+h3{font-size:23px;margin:0 0 10px}
+.lead{font-size:17px;max-width:620px;color:#5d6a70}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{border:0;border-radius:999px;padding:13px 20px;font-size:13px;font-weight:800;transition:.2s}
+.btn.primary{background:var(--teal);color:#fff}.btn.primary:hover{background:#205e5b;transform:translateY(-1px)}
+.btn.secondary{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.btn.dark{background:var(--navy);color:white}.btn.small{padding:9px 14px;font-size:12px}
+.hero-art{min-height:390px;border-radius:28px;background:linear-gradient(145deg,#e9eee8,#f5e8d3);position:relative;overflow:hidden;display:grid;place-items:center}
+.giftbox{width:180px;height:150px;background:linear-gradient(135deg,#bd8b4a,#e0bd7f);border-radius:8px 8px 14px 14px;position:relative;box-shadow:0 28px 30px rgba(48,54,45,.18);transform:rotate(-7deg)}
+.giftbox:before{content:"";position:absolute;left:75px;top:-25px;width:30px;height:200px;background:#f3e4c9}
+.giftbox:after{content:"";position:absolute;left:-12px;top:-15px;width:204px;height:28px;border-radius:5px;background:#d6aa69}
+.ribbon{position:absolute;z-index:2;left:68px;top:-57px;width:55px;height:43px;border:12px solid #f4e7cf;border-radius:50% 50% 0 50%;transform:rotate(25deg)}
+.art-note{position:absolute;background:#fff;padding:14px 18px;border-radius:13px;box-shadow:var(--shadow);font-family:Georgia,serif;color:var(--navy)}
+.note1{top:45px;left:28px;transform:rotate(-6deg)}.note2{bottom:45px;right:25px;transform:rotate(5deg)}
+.section-head{max-width:720px;margin:0 auto 28px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin:25px 0 50px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 5px 20px rgba(20,43,59,.035)}
+.card p{color:var(--muted);font-size:14px;margin:8px 0 0}
+.cardicon{width:42px;height:42px;background:var(--soft);border-radius:13px;display:grid;place-items:center;font-size:20px;margin-bottom:17px}
+.band{background:var(--navy);color:#e3ebea;border-radius:25px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:25px;margin:34px 0}
+.band h2{color:white;margin:0 0 8px}.band p{margin:0;color:#c5d3d4}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:5px 0 25px}
+.subnav span{border-radius:99px;background:#fff;border:1px solid var(--line);padding:8px 13px;font-size:12px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 8px 25px rgba(20,43,59,.04)}
+.panelhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+label{display:block;font-size:12px;font-weight:800;color:#53636a;margin:13px 0 6px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid #dce2df;border-radius:11px;background:#fff;color:var(--ink);outline:none}
+textarea{min-height:105px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(43,119,116,.1)}
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:8px}
+.check-option{display:flex;align-items:flex-start;gap:9px;background:#fbfaf7;border:1px solid var(--line);border-radius:11px;padding:10px 11px;font-size:12px;color:#52636c}
+.check-option input{width:auto;margin:3px 0 0;accent-color:var(--teal)}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin:25px 0}
+.service-detail{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 5px 20px rgba(20,43,59,.035)}
+.service-detail p,.service-detail li{font-size:13px;color:var(--muted)}
+.service-detail ul{padding-left:19px;margin:10px 0 0}
+.service-detail li{margin:6px 0}
+.service-detail .cardicon{margin-bottom:12px}
+.history-list{display:grid;gap:8px;margin-top:12px}
+.history-item{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:12px}
+.history-item strong{color:var(--navy)}
+.history-item .plus{color:#23745f;font-weight:900}
+.history-item .minus{color:#a34d40;font-weight:900}
+.profile-meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.profile-meta span{background:#f4f6f3;border-radius:99px;padding:6px 10px;color:#64737a;font-size:11px}
+.full-width{grid-column:1/-1}
+.member-identity{display:flex;align-items:center;gap:14px;margin:14px 0 18px;padding:14px;background:#f8faf8;border:1px solid var(--line);border-radius:16px}
+.member-avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;background:#e8efeb;border:3px solid #fff;box-shadow:0 2px 10px #173b321a}
+.business-hero{display:grid;grid-template-columns: minmax(180px, .8fr) 1.2fr;gap:20px;align-items:center}
+.business-cover{width:100%;height:210px;object-fit:cover;border-radius:16px;background:#e9efeb}
+.business-services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:18px}
+.business-service{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#fff}
+.business-service img{width:100%;height:125px;object-fit:cover;display:block}
+.business-service div{padding:12px}.business-service p{font-size:12px;color:var(--muted);margin:5px 0 0}
+@media(max-width:650px){.business-hero{grid-template-columns:1fr}.business-services{grid-template-columns:1fr 1fr}.member-avatar{width:62px;height:62px}}
+@media(max-width:800px){.detail-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.check-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 13px}
+.muted{color:var(--muted);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.stat{padding:15px;border-radius:15px;background:var(--cream)}
+.stat strong{display:block;color:var(--navy);font-size:25px;font-family:Georgia,serif}
+.stat span{font-size:11px;color:var(--muted);font-weight:700}
+.progress{height:9px;background:#e9eeeb;border-radius:99px;overflow:hidden;margin:10px 0}
+.progress>i{height:100%;display:block;background:linear-gradient(90deg,var(--teal),#7aa79b);width:0%;border-radius:99px}
+.tierpill{display:inline-flex;align-items:center;gap:7px;background:#f4ead7;color:#815d26;border-radius:99px;padding:7px 12px;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.tierlist{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tier{border:1px solid var(--line);border-radius:15px;padding:16px;background:#fff}
+.tier strong{display:block;color:var(--navy);font-family:Georgia,serif;font-size:19px}
+.tier em{display:block;color:var(--teal);font-size:12px;font-style:normal;font-weight:800;margin:5px 0}
+.qrbox{width:120px;height:120px;border:8px solid white;outline:1px solid var(--line);background:repeating-conic-gradient(#22333a 0% 25%,#fff 0% 50%) 50% / 18px 18px;position:relative;margin:12px auto}
+.qrbox:after{content:"DEMO";position:absolute;inset:0;display:grid;place-items:center;background:rgba(255,255,255,.83);font-weight:900;letter-spacing:.2em;font-size:13px;color:var(--navy)}
+.notice{background:#fff8e9;border:1px solid #f0dfbd;color:#75592e;border-radius:13px;padding:12px 14px;font-size:12px;margin-top:14px}
+.result{background:var(--soft);border-radius:17px;padding:18px;margin-top:15px}
+.result strong{font-family:Georgia,serif;font-size:27px;color:var(--navy)}
+.resultgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.smalllabel{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+footer{background:var(--navy);color:#dbe4e4;padding:35px 24px}
+.footerinner{max-width:1150px;margin:auto;display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap}
+footer p{color:#aebfc0;font-size:12px;max-width:550px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 17px;border-radius:99px;font-size:13px;box-shadow:var(--shadow);display:none;z-index:30}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:25px}.hero-art{min-height:300px}.cards{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav{align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start}.band{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){main{padding:20px 15px 55px}.cards,.tierlist{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.panel{padding:19px}.band{padding:25px}.brand{font-size:14px}.navlinks button{padding:8px 10px;font-size:12px}}
+</style>
+
+<style>
+@media (max-width: 800px) {
+  header { position: relative; }
+  .nav { padding: 12px 15px; gap: 10px; }
+  .navlinks { width: 100%; flex-wrap: wrap; gap: 5px; }
+  .navlinks button { min-height: 38px; }
+  .lang-switch { margin: 0; }
+  .hero { gap: 20px; }
+  h1 { font-size: clamp(36px, 9vw, 52px); }
+  .hero-art { min-height: 280px; }
+  .grid2 > *, .detail-grid > *, .formgrid > *, .cards > * { min-width: 0; }
+  input, select, textarea { font-size: 16px; max-width: 100%; }
+  #chatPanel { right: 14px !important; bottom: 70px !important;
+    height: min(540px, calc(100dvh - 100px)) !important; }
+  #chatLauncher { right: 14px !important; bottom: 14px !important; }
+  body { padding-bottom: 65px; }
+}
+</style>
+<style>.hgphotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}.hgphotos figure{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 6px 20px rgba(20,43,59,.05)}.hgphotos img{display:block;width:100%;height:220px;object-fit:cover;background:#edf4f2}.hgphotos figcaption{display:grid;gap:3px;padding:12px 14px;font-size:12px;color:#687780}.hgphotos figcaption strong{color:var(--navy);font-size:14px}.hgphotos figcaption span{font-size:12px}#booking .panel{margin:20px 0}#hgForm label{display:flex;flex-direction:column;gap:6px;font-weight:600}#hgForm label[hidden],#hgDesk[hidden]{display:none}#hgForm input,#hgForm select,#hgForm textarea,#hgList select{font-size:16px;max-width:100%;padding:10px;border:1px solid #cbd6d5;border-radius:8px;background:white;color:#20303a}#hgForm .formgrid{margin-bottom:16px}#hgList article{padding:14px 0;border-bottom:1px solid #ddd;overflow-wrap:anywhere}#hgResult{margin-top:12px}@media(max-width:520px){.hgphotos{grid-template-columns:1fr}.hgphotos img{height:170px}}</style><style>
+.quickhub{margin:24px 0;padding:22px;border:1px solid #d9e5df;border-radius:22px;background:#f4f8f5;color:#173b35}.quickhub h2{margin:0 0 6px}.quickgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}.quickgrid button{background:white;border:1px solid #cdded6;border-radius:16px;padding:16px;text-align:left;color:#173b35;cursor:pointer;font:inherit;min-height:94px}.quickgrid b,.quickgrid small{display:block}.quickgrid small{margin-top:5px;line-height:1.4}.quickgrid button:focus-visible{outline:3px solid #a77537}.quickgrid span{font-size:22px;display:block;margin-bottom:6px}@media(max-width:650px){.quickgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.quickhub{padding:14px}.quickgrid button{padding:12px}.navlinks{max-width:100%;flex-wrap:wrap}.formgrid{grid-template-columns:1fr!important}.formgrid label{min-width:0}.formgrid input,.formgrid select,.formgrid textarea{max-width:100%;box-sizing:border-box;font-size:16px}.hgphotos{grid-template-columns:1fr}.hgphotos img{height:180px}}
+</style><style>#hgForm label[hidden],#hgFormPanel[hidden],#hgDesk[hidden]{display:none!important}</style></head>
+<body>
+<div class="topbar">THOUGHTFUL GUEST GIFTS · MEMORABLE EXPERIENCES · REASONS TO RETURN</div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#" aria-label="Honored Guest Keepsakes home">
+      <span class="brandmark">H</span><span>HONORED GUEST KEEPSAKES<small>Hospitality appreciation & loyalty</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <button class="active" data-page="home">Home</button>
+      <button data-page="services">Our Services</button>
+      <button data-page="guest">Guest Loyalty</button>
+      <button data-page="booking">Book & Order</button>
+      <button data-page="partner">Partner With Us</button>
+      <div class="lang-switch" aria-label="Language selector"><button type="button" id="langEnglish" class="selected" aria-pressed="true">English</button><button type="button" id="langAmharic" aria-pressed="false">አማርኛ</button></div>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page active" id="home"><div class="quickhub"><h2>How can we help?</h2><p>Explore hospitality services or try the partner demonstration.</p><div class="quickgrid">
+<button type="button" data-go="booking" data-mode="pre"><span>🏨</span><b>Book a visit</b><small>Rooms, tables, spa and events</small></button>
+<button type="button" data-go="booking" data-mode="stay"><span>🍽️</span><b>I'm staying here</b><small>Order food or request assistance</small></button>
+<button type="button" data-go="guest"><span>🎁</span><b>Guest rewards</b><small>Try the loyalty experience</small></button>
+<button type="button" data-go="services"><span>✨</span><b>Explore services</b><small>Gifts and guest appreciation</small></button>
+<button type="button" data-go="booking" data-mode="staff"><span>📋</span><b>Staff demo</b><small>Review sample requests</small></button>
+<button type="button" data-go="partner"><span>🤝</span><b>Partner with us</b><small>For owners and managers</small></button></div><p><small>Interactive demo · Use sample details only</small></p></div>
+  <div class="hero">
+    <div>
+      <div class="eyebrow">A better way to say thank you</div>
+      <h1>A thoughtful gift.<br>A lasting connection.</h1>
+      <p class="lead">We help hotels, restaurants, resorts, lodges and service businesses turn guest appreciation into lasting relationships through branded keepsakes and digital loyalty experiences.</p>
+      <div class="actions"><button class="btn primary" data-go="booking">Book & Order</button><button class="btn secondary" data-go="partner">Become a Partner</button><button class="btn secondary" data-go="guest">Explore Guest Loyalty</button></div>
+    </div>
+    <div class="hero-art"><div class="art-note note1">Thank you for staying with us</div><div class="giftbox"><div class="ribbon"></div></div><div class="art-note note2">A reason to return ♡</div></div>
+  </div>
+  <div class="section-head"><div class="eyebrow">What we do</div><h2>Small gestures. Meaningful returns.</h2><p class="muted">A joined-up guest experience that supports your brand before, during and after every visit.</p></div>
+  <div class="cards">
+    <article class="card"><div class="cardicon">🎁</div><h3>Branded Keepsakes</h3><p>Thoughtful gifts, postcards, pens and practical items personalized with your business identity.</p></article>
+    <article class="card"><div class="cardicon">💌</div><h3>Guest Appreciation</h3><p>Memorable thank-you messages and departure gifts that make guests feel recognized.</p></article>
+    <article class="card"><div class="cardicon">📱</div><h3>Digital Loyalty</h3><p>A QR-led guest journey with points, membership levels and rewards configured for each partner.</p></article>
+  </div>
+  <div class="band"><div><h2>Make every visit count.</h2><p>Build guest relationships that continue after checkout.</p></div><button class="btn primary" data-go="partner">Start a Partnership</button></div>
+  <div class="section-head"><div class="eyebrow">How it works</div><h2>From welcome to return visit</h2></div>
+  <div class="cards">
+    <article class="card"><div class="cardicon">01</div><h3>Welcome</h3><p>Guests receive a branded keepsake or appreciation card from your business.</p></article>
+    <article class="card"><div class="cardicon">02</div><h3>Connect</h3><p>They scan your business QR and join your customized loyalty programme.</p></article>
+    <article class="card"><div class="cardicon">03</div><h3>Reward</h3><p>Eligible visits or purchases earn points that can unlock benefits and encourage returns.</p></article>
+  </div>
+</section>
+
+<section class="page" id="services">
+  <div class="section-head"><div class="eyebrow">Our services</div><h2>One guest experience, thoughtfully connected.</h2><p class="muted">We combine branded products, personal appreciation and a digital loyalty journey. Every package is tailored to the partner business, its guests, brand identity and budget.</p></div>
+  <div class="detail-grid">
+    <article class="service-detail"><div class="cardicon">✒️</div><h3>1. Branded Promotional Products</h3><p>Useful, high-quality items customized with your business name, logo and brand colours. They keep your brand visible after a guest leaves.</p><ul><li>Branded pens, notebooks and stationery.</li><li>Key chains, travel accessories and practical keepsakes.</li><li>Conference folders, event gifts and items for VIP or business guests.</li><li>Design and quantities selected to suit your audience and budget.</li></ul></article>
+    <article class="service-detail"><div class="cardicon">💌</div><h3>2. Thank-you Cards & Guest Appreciation</h3><p>Personalized postcards and appreciation notes for checkout, the end of a service, special occasions or follow-up messages.</p><ul><li>Business logo, name and brand colours take priority in the design.</li><li>Guest name and a warm, customized thank-you message.</li><li>Amharic and English options, with Afaan Oromoo or Tigrigna where appropriate.</li><li>QR code can be printed on the card to connect guests to the loyalty programme.</li></ul></article>
+    <article class="service-detail"><div class="cardicon">🎁</div><h3>3. Guest Gifts & Ethiopian Welcome Collection</h3><p>Curated gifts selected according to the guest profile, the location of the business and the amount the partner wishes to spend.</p><ul><li>Coffee ceremony gifts: mini jebena, sini cups and locally roasted coffee.</li><li>Handcrafted keepsakes: woven coasters, small baskets, netela, leather or wooden accessories.</li><li>Local products: honey, spice blends and tea in appropriately packaged containers.</li><li>Stationery, illustrated postcards and reusable gift boxes.</li></ul></article>
+    <article class="service-detail"><div class="cardicon">📱</div><h3>4. QR Code & Digital Loyalty Journey</h3><p>A proposed guest journey that links a printed QR code to a digital member profile and the partner's loyalty programme.</p><ul><li>Guests scan a partner-specific QR code and register.</li><li>Eligible visits, bookings or purchases earn points under agreed rules.</li><li>Members can check points, visits, membership level and available rewards.</li><li>Phone number, SMS or Telegram access can be explored for guests who prefer alternatives to QR registration.</li></ul></article>
+    <article class="service-detail"><div class="cardicon">🏅</div><h3>5. Membership Levels & Rewards</h3><p>Silver, Gold and Platinum-style levels encourage repeat visits and recognize returning guests.</p><ul><li>Each partner sets the points required for each level.</li><li>Possible benefits include discounts, special offers, welcome treats or premium recognition.</li><li>Reward conditions, redemption rules and expiry terms are agreed before launch.</li><li>Illustrative demo thresholds are Silver: 0, Gold: 200 and Platinum: 500 points.</li></ul></article>
+    <article class="service-detail"><div class="cardicon">📊</div><h3>6. Programme Insights & Review</h3><p>Once the live platform is implemented, participating businesses can review performance and improve their programme.</p><ul><li>Promotional products and appreciation gifts distributed.</li><li>QR scans, new registrations and active loyalty members.</li><li>Points earned, rewards redeemed and repeat visits or bookings.</li><li>Guest feedback and satisfaction indicators.</li></ul></article>
+  </div>
+  <div class="panel">
+    <div class="section-head"><div class="eyebrow">Gift package examples</div><h2>Choose the level that fits your guests.</h2><p class="muted">These are package concepts. Final items and prices are agreed after consultation and quoted in ETB.</p></div>
+    <div class="tierlist">
+      <div class="tier"><strong>Essential</strong><em>Simple appreciation</em><p class="muted">A branded pen or key chain, a personalized thank-you postcard with QR code, and the guest's name on the card.</p></div>
+      <div class="tier"><strong>Standard</strong><em>A local touch</em><p class="muted">A selected local gift such as coffee or a woven coaster, bilingual postcard, branded packaging and QR code.</p></div>
+      <div class="tier"><strong>Premium</strong><em>Memorable welcome set</em><p class="muted">A fuller Ethiopian Welcome gift set, guest name on the gift, reusable gift box, QR code and a loyalty welcome offer.</p></div>
+    </div>
+  </div>
+  <div class="panel" id="partnerShowcase" style="margin:28px 0">
+    <div class="panelhead"><div><div class="eyebrow">Explore partner businesses</div><h3>Sample business profiles</h3><p class="muted">Explore example hospitality businesses, their contact details and the services or facilities they offer.</p></div></div>
+    <label for="servicePartnerCode">Choose a sample business</label>
+    <select id="servicePartnerCode">
+      <option value="Sample Partner Hotel">Sample Partner Hotel</option><option value="Sample Restaurant">Sample Restaurant</option><option value="Sample Resort">Sample Resort</option><option value="Sample Lodge">Sample Lodge</option><option value="Sample Spa">Sample Spa</option>
+    </select>
+    <div class="business-hero" style="margin-top:18px"><img class="business-cover" id="businessCover" alt="Partner business"><div><h3 id="businessTitle">Sample Partner Hotel</h3><p class="muted" id="businessDescription">A sample hotel profile showcasing accommodation, dining and guest facilities.</p><div class="profile-meta"><span id="businessLocation">Location: Ethiopia</span><span id="businessHours">Hours: Contact business</span></div><p class="muted" id="businessContact">Contact details will be provided by the partner.</p><p class="muted" id="businessWebsiteDisplay">Website: Not provided</p></div></div>
+    <h3 style="margin-top:24px">Explore services & facilities</h3><div class="business-services" id="businessServices"></div>
+    <div class="notice" style="margin-top:16px">Partner information and photos shown here are illustrative sample content. Each participating business should provide its verified address, phone, website, menu, room details, prices and real service photos.</div>
+  </div>
+  <div class="band"><div><h2>Designed around your business.</h2><p>We discuss your brand, guests, quantities, languages, rewards and budget before preparing a tailored proposal.</p></div><button class="btn primary" data-go="partner">Request a tailored proposal</button></div>
+  <div class="notice"><strong>Important:</strong> This website is an interactive demonstration. Live QR codes, secure guest accounts, automatic point awards, payment integrations and programme reporting require a production platform to be built and connected. Point thresholds and rewards shown here are examples, not a universal offer.</div>
+</section>
+<section class="page" id="guest">
+  <div class="section-head"><div class="eyebrow">Guest loyalty portal · interactive demo</div><h2>Your visits deserve a little more.</h2><p class="muted">Register a demo profile to see your current membership level, available points, lifetime points, visits and progress towards the next level.</p></div>
+  <div class="grid2">
+    <div class="panel">
+      <div class="panelhead"><div><h3>Create your member profile</h3><p class="muted">Enter sample details to try the guest experience.</p></div><span class="tierpill">Guest</span></div>
+      <form id="guestForm">
+        <label for="guestName">Full name</label><input id="guestName" required maxlength="70" placeholder="Your name">
+        <label for="guestEmail">Email address</label><input id="guestEmail" type="email" required maxlength="120" placeholder="you@example.com">
+        <label for="guestPhoto">Profile photo</label><input id="guestPhoto" type="file" accept="image/*"><p class="muted">Choose a photo to display on your member dashboard (demo only).</p>
+        <label for="partnerCode">Partner business</label><select id="partnerCode"><option value="Sample Partner Hotel">Sample Partner Hotel</option><option value="Sample Restaurant">Sample Restaurant</option><option value="Sample Resort">Sample Resort</option><option value="Sample Lodge">Sample Lodge</option><option value="Sample Spa">Sample Spa</option></select>
+        <label class="check-option"><input id="guestConsent" type="checkbox" required><span>I agree to create this sample loyalty profile for demonstration purposes.</span></label>
+        <div class="actions"><button class="btn primary" type="submit">Create Demo Profile</button></div>
+      </form>
+      <div class="notice">Demo only: do not enter sensitive or private information. Your sample profile and points are saved only in this browser on this device. This is not a live membership account.</div>
+    </div>
+    <div class="panel">
+      <div class="panelhead"><div><h3>Your loyalty dashboard</h3><p class="muted" id="welcomeText">Register above to create a sample profile.</p></div><span id="tierBadge" class="tierpill">Not enrolled</span></div>
+      <div class="member-identity"><img class="member-avatar" id="memberAvatar" alt="Member profile photo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23e7eee9'/%3E%3Ccircle cx='50' cy='37' r='18' fill='%2389a69a'/%3E%3Cpath d='M17 91c3-22 16-32 33-32s30 10 33 32' fill='%2389a69a'/%3E%3C/svg%3E"><div><h3 id="memberName" style="margin:0">Your name</h3><p class="muted" id="memberEmail" style="margin:4px 0">No email saved</p><div class="profile-meta"><span id="memberBusiness">No partner selected</span></div></div></div>
+      <div class="stats">
+        <div class="stat"><strong id="pointsValue">0</strong><span>AVAILABLE POINTS</span></div>
+        <div class="stat"><strong id="lifetimeValue">0</strong><span>LIFETIME POINTS</span></div>
+        <div class="stat"><strong id="visitValue">0</strong><span>VISITS</span></div>
+        <div class="stat"><strong id="nextValue">200</strong><span>POINTS TO NEXT LEVEL</span></div>
+      </div>
+      <div class="smalllabel" id="progressLabel">Progress to Gold</div><div class="progress"><i id="progressBar"></i></div>
+      <p class="muted" id="progressText">Your membership progress will appear after registration.</p>
+      <div class="result"><div class="smalllabel">Your current member benefit</div><strong id="benefitValue">Join to view</strong><p class="muted" id="benefitText">Your participating business will define the offers and rewards available at each level.</p></div>
+      <div class="actions"><button class="btn primary" id="addVisit" disabled>Add Demo Visit (+20 points)</button><button class="btn secondary" id="resetGuest">Reset Demo</button></div>
+      <div class="result"><div class="smalllabel">Sample reward</div><strong>50 points</strong><p class="muted">Use 50 available points to redeem this illustrative sample reward. Actual rewards and conditions are set by each partner.</p><button class="btn dark small" id="redeem" disabled>Redeem Sample Reward</button></div>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:22px">
+    <div class="panelhead"><div><h3>Your points activity</h3><p class="muted">A recent record of points earned and rewards used in this demo.</p></div></div>
+    <div id="pointsHistory" class="history-list"><p class="muted">No activity yet. Register and add a demo visit to see your points history.</p></div>
+  </div>
+  <div class="panel" style="margin-top:22px">
+    <div class="panelhead"><div><h3>Membership levels</h3><p class="muted">The example thresholds below are for demonstration. Your actual partner business may use different rules and benefits.</p></div></div>
+    <div class="tierlist" id="guestTierCards">
+      <div class="tier"><strong>Silver</strong><em>0 points</em><p class="muted">Welcome offer and member updates.</p></div>
+      <div class="tier"><strong>Gold</strong><em>200 points</em><p class="muted">Example member discount or special offer.</p></div>
+      <div class="tier"><strong>Platinum</strong><em>500 points</em><p class="muted">Example premium recognition or added benefit.</p></div>
+    </div>
+  </div>
+  <div class="notice">The patterned QR-style graphic elsewhere on this demo is not scannable. A unique, working QR code, secure online profiles and accurate real-time point updates must be configured on a live platform.</div>
+</section>
+<section class="page" id="partner">
+  <div class="section-head"><div class="eyebrow">Partner with us</div><h2>Let’s create a better guest experience together.</h2><p class="muted">Share the details of your business, guests and service requirements so we can prepare a proposal that fits your brand and budget.</p></div>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Business & contact information</h3>
+      <form id="partnerForm">
+        <label for="businessName">Business name *</label><input id="businessName" required maxlength="100" placeholder="Hotel, restaurant or resort name">
+        <div class="formgrid"><div><label for="businessType">Business type *</label><select id="businessType" required><option>Hotel</option><option>Restaurant / Café</option><option>Resort / Lodge</option><option>Spa / Wellness</option><option>Conference / Event venue</option><option>Wedding / Event venue</option><option>Tourism business</option><option>Other</option></select></div><div><label for="businessCity">City / Country *</label><input id="businessCity" required placeholder="City, Country" maxlength="100"></div></div>
+        <div class="formgrid"><div><label for="contactName">Contact person *</label><input id="contactName" required maxlength="80" placeholder="Full name"></div><div><label for="contactRole">Position / Role</label><input id="contactRole" maxlength="80" placeholder="Manager, owner, marketing... "></div></div>
+        <div class="formgrid"><div><label for="contactEmail">Business email *</label><input id="contactEmail" type="email" required maxlength="120" placeholder="name@business.com"></div><div><label for="contactPhone">Phone / WhatsApp</label><input id="contactPhone" type="tel" maxlength="40" placeholder="+251 ..."></div></div>
+        <label for="businessWebsite">Website or social media link</label><input id="businessWebsite" type="url" maxlength="180" placeholder="https://...">
+        <label>Which services are you interested in? *</label>
+        <div class="check-grid" id="serviceChoices">
+          <label class="check-option"><input type="checkbox" name="services" value="Branded promotional products"><span>Branded pens, notebooks & promotional products</span></label>
+          <label class="check-option"><input type="checkbox" name="services" value="Thank-you cards and postcards"><span>Thank-you cards & personalized postcards</span></label>
+          <label class="check-option"><input type="checkbox" name="services" value="Guest appreciation gifts"><span>Guest appreciation gifts & gift packages</span></label>
+          <label class="check-option"><input type="checkbox" name="services" value="QR digital loyalty programme"><span>QR digital loyalty programme</span></label>
+          <label class="check-option"><input type="checkbox" name="services" value="Membership levels and rewards"><span>Membership levels, points & rewards</span></label>
+          <label class="check-option"><input type="checkbox" name="services" value="Complete package"><span>Complete package: gifts + loyalty</span></label>
+        </div>
+        <div class="formgrid"><div><label for="monthlyGuests">Approx. guests / customers per month</label><input id="monthlyGuests" type="number" min="0" max="10000000" placeholder="e.g. 500"></div><div><label for="giftQuantity">Estimated gift / card quantity</label><input id="giftQuantity" type="number" min="0" max="10000000" placeholder="e.g. 200"></div></div>
+        <div class="formgrid"><div><label for="packageLevel">Package preference</label><select id="packageLevel"><option>Not sure — please advise</option><option>Essential</option><option>Standard</option><option>Premium</option><option>Customized package</option></select></div><div><label for="budget">Estimated budget (ETB)</label><input id="budget" maxlength="80" placeholder="e.g. 20,000–40,000 ETB"></div></div>
+        <label for="guestProfile">Who are your main guests / customers?</label><textarea id="guestProfile" maxlength="700" placeholder="For example: local families, international tourists, business travellers, conference attendees, VIP or long-stay guests..."></textarea>
+        <label for="giftPreferences">Preferred gift items, branding, language or design ideas</label><textarea id="giftPreferences" maxlength="900" placeholder="Tell us about preferred products, logo colours, Amharic / English / Afaan Oromoo / Tigrigna, local crafts, packaging, etc."></textarea>
+        <label for="loyaltyNeeds">Loyalty programme requirements (optional)</label><textarea id="loyaltyNeeds" maxlength="900" placeholder="What should earn points: stays, bookings, visits or purchases? What benefits or rewards would you like to offer? Any preferred membership levels?"></textarea>
+        <label for="partnerNotes">Other requirements / target launch date</label><textarea id="partnerNotes" maxlength="1000" placeholder="Share quantities, delivery location, expected timing, special requests or questions."></textarea>
+        <label class="check-option"><input id="partnerConsent" type="checkbox" required><span>I confirm that I am providing these business details voluntarily for this sample partnership enquiry.</span></label>
+        <div class="actions"><button class="btn primary" type="submit">Create Detailed Enquiry Summary</button></div>
+      </form>
+      <p class="muted">This demo creates a summary on this device only. It does not email, upload or submit the enquiry to Honored Guest Keepsakes.</p>
+    </div>
+    <div class="panel">
+      <h3>How we prepare your service</h3>
+      <div class="tier" style="margin:15px 0"><strong>01 · Understand your business</strong><p class="muted">Review your services, brand identity, customer profile, guest volume, objectives and budget.</p></div>
+      <div class="tier" style="margin:15px 0"><strong>02 · Select products and gifts</strong><p class="muted">Recommend promotional items, appreciation cards, local gift options, quantities and packaging.</p></div>
+      <div class="tier" style="margin:15px 0"><strong>03 · Define loyalty rules</strong><p class="muted">Agree QR registration, eligible visits or purchases, points, levels, rewards and redemption rules.</p></div>
+      <div class="tier" style="margin:15px 0"><strong>04 · Approve design and quotation</strong><p class="muted">Review sample designs, materials, quantities, delivery and a customized quotation in ETB.</p></div>
+      <div class="tier" style="margin:15px 0"><strong>05 · Prepare and review</strong><p class="muted">Plan production, distribution, staff processes and performance review for the live programme.</p></div>
+      <div class="notice">Pricing depends on selected products, quantities, materials, printing, packaging and digital platform features. A detailed quotation is prepared after consultation.</div>
+    </div>
+  </div>
+  <div id="enquiryOutput" class="panel" style="display:none;margin-top:20px"></div>
+</section>
+<section class="page" id="booking">
+<div class="eyebrow">Ethiopian hospitality · Guest experience</div><h1>Book & Order</h1>
+<p class="lead">Plan your visit or request a service during your stay.</p>
+<div class="hgphotos" aria-label="Sample hotel and guest service photos">
+<figure>
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Elegant hotel exterior and swimming pool" loading="lazy" onerror="this.style.display='none'">
+  <figcaption><strong>Hotel stay</strong><span>Rooms, reception and guest facilities</span></figcaption>
+</figure>
+<figure>
+  <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Comfortable hotel guest room" loading="lazy" onerror="this.style.display='none'">
+  <figcaption><strong>Room booking</strong><span>Comfortable accommodation for your visit</span></figcaption>
+</figure>
+<figure>
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Restaurant table prepared for dining" loading="lazy" onerror="this.style.display='none'">
+  <figcaption><strong>Dining &amp; food orders</strong><span>Restaurant meals and guest dining</span></figcaption>
+</figure>
+<figure>
+  <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Freshly prepared coffee" loading="lazy" onerror="this.style.display='none'">
+  <figcaption><strong>Coffee &amp; refreshments</strong><span>Ethiopian coffee and other beverages</span></figcaption>
+</figure>
+</div>
+<div class="actions"><button class="btn primary" type="button" id="preBtn">Book before arrival</button><button class="btn secondary" type="button" id="stayBtn">Order during stay</button><button class="btn secondary" type="button" id="staffBtn">Demo staff desk</button><button class="btn secondary" type="button" id="checkoutBtn">Review bill &amp; checkout</button></div>
+<div class="panel" id="hgFormPanel"><h2 id="hgTitle">Request a booking</h2><form id="hgForm">
+<div class="formgrid"><label>Sample partner<select id="hgPartner"><option>Sample Partner Hotel</option><option>Sample Restaurant</option><option>Sample Resort</option><option>Sample Lodge</option><option>Sample Spa</option></select></label>
+<label>Service<select id="hgService" required></select></label>
+<label>Guest name (sample)<input id="hgName" required placeholder="Sample name"></label>
+<label id="hgContactLabel">Contact (sample)<input id="hgContact" placeholder="Sample phone or email"></label>
+<label id="hgRoomLabel" hidden>Room number (sample)<input id="hgRoom" placeholder="205"></label>
+<label id="hgDateLabel">Date<input id="hgDate" type="date"></label>
+<label id="hgEndLabel">Check-out date (rooms only)<input id="hgEnd" type="date"></label>
+<label id="hgTimeLabel">Time (optional)<input id="hgTime" type="time"></label>
+<label id="hgCountLabel">Guests / quantity<input id="hgCount" type="number" min="1" value="1" required></label>
+<label style="grid-column:1/-1">Notes / preferences<textarea id="hgNotes" rows="2" placeholder="Optional details"></textarea></label></div>
+<button class="btn primary" type="submit">Submit demo request</button></form><p id="hgResult" role="status"></p></div>
+<div class="panel" id="checkoutPanel" hidden><h2>Review bill &amp; checkout</h2><p>Interactive demo · Sample charges in ETB. No payment is taken.</p><form id="checkoutForm"><div class="formgrid"><label>Partner<select id="coPartner"><option>Sample Partner Hotel</option><option>Sample Resort</option><option>Sample Lodge</option></select></label><label>Room number<input id="coRoom" required placeholder="e.g. 205" value="205"></label></div><button class="btn primary" type="submit">View sample bill</button></form><div id="coBill" hidden><h3>Stay summary</h3><div id="coLines"></div><p id="coTotal"></p><label>Feedback or charge question<textarea id="coNote" rows="3" placeholder="Tell reception what to review (optional)"></textarea></label><div class="actions"><button class="btn secondary" type="button" id="coReview">Ask reception to review</button><button class="btn primary" type="button" id="coConfirm">Confirm charges &amp; request checkout</button></div><p id="coResult" role="status"></p></div></div><div class="panel" id="hgDesk" hidden><h2>Demo staff desk</h2><p>Sample requests on this device only. Select a status to simulate staff handling.</p><div id="hgList"></div></div>
+<p class="muted">Demonstration only. Requests are stored on this device, not sent to hotels. No real availability, payments or room verification. Use sample details only. Photos illustrate hospitality and do not imply partnerships.</p>
+</section>
+</main>
+<footer><div class="footerinner"><div><strong>HONORED GUEST KEEPSAKES</strong><p>A thoughtful gift, a lasting impression, a reason to return.</p></div><div><strong>Hospitality appreciation & loyalty</strong><p>Branded keepsakes · Guest appreciation · Digital loyalty programme</p></div></div></footer>
+
+<button id="chatLauncher" aria-label="Open chat assistant" style="position:fixed;right:22px;bottom:22px;z-index:40;border:0;border-radius:999px;background:#2b7774;color:#fff;padding:15px 20px;font-weight:800;box-shadow:0 12px 35px rgba(20,43,59,.22)">💬 Chat with us</button>
+<section id="chatPanel" aria-label="Honored Guest Keepsakes chat assistant" style="display:none;position:fixed;right:22px;bottom:85px;width:min(370px,calc(100vw - 28px));height:min(540px,calc(100vh - 120px));z-index:41;background:#fff;border:1px solid #dfe6e2;border-radius:20px;box-shadow:0 22px 70px rgba(20,43,59,.25);overflow:hidden;flex-direction:column">
+  <div style="background:#142b3b;color:#fff;padding:16px 17px;display:flex;align-items:center;justify-content:space-between">
+    <div><strong>Honored Guest Assistant</strong><div style="font-size:11px;color:#c6d6d5">Ask about our services</div></div>
+    <button id="chatClose" aria-label="Close chat" style="border:0;background:transparent;color:#fff;font-size:23px">×</button>
+  </div>
+  <div id="chatMessages" aria-live="polite" style="padding:15px;overflow:auto;flex:1;background:#fbfaf7;display:flex;flex-direction:column;gap:10px">
+    <div style="align-self:flex-start;max-width:88%;background:#edf4f2;border-radius:14px 14px 14px 4px;padding:11px 13px;font-size:13px">Hello! 👋 Welcome to Honored Guest Keepsakes. I can answer questions about our branded gifts, guest appreciation and digital loyalty services. What would you like to know?</div>
+    <div style="display:flex;flex-wrap:wrap;gap:7px">
+      <button class="chatQuick" data-q="What services do you offer?">Our services</button>
+      <button class="chatQuick" data-q="How does the guest loyalty programme work?">Loyalty programme</button>
+      <button class="chatQuick" data-q="How can my hotel become a partner?">Become a partner</button>
+    </div>
+  </div>
+  <form id="chatForm" style="display:flex;gap:8px;padding:12px;border-top:1px solid #e5e8e6;background:#fff">
+    <input id="chatInput" aria-label="Type your question" maxlength="300" placeholder="Type your question..." style="min-width:0;flex:1;border:1px solid #dce2df;border-radius:999px;padding:11px 13px;font-size:13px">
+    <button type="submit" style="border:0;border-radius:999px;background:#2b7774;color:#fff;padding:0 16px;font-weight:800">Send</button>
+  </form>
+  <div style="padding:0 13px 10px;color:#899397;font-size:10px;background:#fff">Automated demo assistant · No live AI connection</div>
+</section>
+<style>
+.chatQuick{border:1px solid #dce5e1;background:#fff;border-radius:99px;padding:7px 10px;font-size:11px;color:#2b7774;font-weight:700}
+.chatBubble{max-width:88%;padding:11px 13px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.chatUser{align-self:flex-end;background:#2b7774;color:#fff;border-radius:14px 14px 4px 14px}
+.chatBot{align-self:flex-start;background:#edf4f2;color:#20303a;border-radius:14px 14px 14px 4px}
+</style>
+<script>
+(function(){
+ const panel=document.getElementById('chatPanel'),launcher=document.getElementById('chatLauncher'),messages=document.getElementById('chatMessages'),input=document.getElementById('chatInput');
+ if(!panel||!launcher)return;
+ launcher.addEventListener('click',()=>{panel.style.display='flex';launcher.style.display='none';input.focus()});
+ document.getElementById('chatClose').addEventListener('click',()=>{panel.style.display='none';launcher.style.display='block'});
+ function add(text,who){const d=document.createElement('div');d.className='chatBubble '+(who==='user'?'chatUser':'chatBot');d.textContent=text;messages.appendChild(d);messages.scrollTop=messages.scrollHeight}
+ function answer(raw){
+  const q=raw.toLowerCase();
+  if(document.documentElement.lang==='am'){
+   if(/hello|hi\b|selam|ሰላም|እንዴት/.test(q))return 'ሰላም! ወደ Honored Guest Keepsakes በደህና መጡ። ስለ አገልግሎቶቻችን እንዴት ልርዳዎት?';
+   if(/service|offer|product|gift|pen|postcard|አገልግሎት|ስጦታ/.test(q))return 'አገልግሎቶቻችን በብራንድ የተዘጋጁ እስክሪብቶችና ደብተሮች፣ የምስጋና ፖስታ ካርዶች፣ የኢትዮጵያ ባህላዊ ስጦታዎች፣ በQR ኮድ የሚሰራ የታማኝነት ምዝገባ፣ የSilver፣ Gold እና Platinum ደረጃዎችና የፕሮግራም አፈጻጸም ግምገማን ያካትታሉ። ፓኬጆች፣ ብዛቶችና ዋጋዎች ለእያንዳንዱ ድርጅት በተለይ ይዘጋጃሉ።';
+   if(/loyalty|point|qr|reward|member|ታማኝ|ነጥብ|ደረጃ/.test(q))return 'በGuest Loyalty ክፍል ውስጥ የሙከራ አባል የአሁኑን ደረጃ፣ ያሉ ነጥቦችን፣ በአጠቃላይ የተሰበሰቡ ነጥቦችን፣ ጉብኝቶችንና ወደ ቀጣዩ ደረጃ ያለውን እድገት ማየት ይችላል። በእያንዳንዱ የሙከራ ጉብኝት 20 ነጥቦች ይጨመራሉ። እውነተኛ የነጥብ ደንቦችና ጥቅሞች በእያንዳንዱ አጋር ይወሰናሉ።';
+   if(/partner|hotel|restaurant|resort|business|join|አጋር|ሆቴል/.test(q))return 'አጋር ለመሆን በዚህ ድረ-ገጽ ላይ ወዳለው “Partner With Us” ክፍል ይሂዱ። የድርጅትዎንና የመገኛ መረጃዎን በመሙላት የጥያቄ ማጠቃለያ ማዘጋጀት ይችላሉ። ይህ ማሳያ ጥያቄውን በቀጥታ አይልክም።';
+   if(/price|cost|budget|payment|fee|ብር|ዋጋ/.test(q))return 'ዋጋው በሚመረጡ ምርቶች፣ ብዛቶች፣ የብራንድ መስፈርቶችና በሚፈለጉ የታማኝነት አገልግሎቶች ይወሰናል። የተበጀ የዋጋ ጥቅስ ከፍላጎትዎ ጋር ከተወያየን በኋላ እናዘጋጃለን።';
+   if(/contact|email|phone|call|አግኙ/.test(q))return 'ጥያቄዎን ለማዘጋጀት “Partner With Us” የሚለውን ክፍል ይጠቀሙ። ይህ ማሳያ ገና ከኢሜይል፣ ከስልክ ወይም ከቀጥታ የጥያቄ ማስገቢያ ጋር አልተገናኘም።';
+   if(/website|live|secure|password|database|online|security/.test(q))return 'ይህ በመስተጋብር የሚሰራ የድረ-ገጽ ማሳያ ነው። ገና ደህንነቱ የተጠበቀ የተጠቃሚ መለያ፣ ማዕከላዊ ዳታቤዝ ወይም ቀጥታ AI ድጋፍ የለውም።';
+   if(/thank|thanks|ጨርስ/.test(q))return 'ስለ Honored Guest Keepsakes ፍላጎት ስላሳዩ እናመሰግናለን።';
+   return 'ስለ ብራንድ ስጦታዎች፣ የምስጋና ካርዶች፣ የደንበኛ ታማኝነት፣ የአጋርነት ጥያቄና ዋጋ መረጃ ልረዳዎት እችላለሁ።';
+  }
+  if(/hello|hi\\b|selam|ሰላም|እንዴት/.test(q))return 'Hello! Welcome. How can I help you learn about Honored Guest Keepsakes?';
+  if(/service|offer|product|gift|pen|postcard|አገልግሎት|ስጦታ/.test(q))return document.documentElement.lang==='am'?'አገልግሎቶቻችን በብራንድ የተዘጋጁ እስክሪብቶችና ደብተሮች፣ የምስጋና ፖስታ ካርዶች፣ የኢትዮጵያ ባህላዊ ስጦታዎች፣ በQR ኮድ የሚሰራ የታማኝነት ምዝገባ፣ የSilver፣ Gold እና Platinum ደረጃዎችና የፕሮግራም አፈጻጸም ግምገማን ያካትታሉ። ፓኬጆች፣ ብዛቶችና ዋጋዎች ለእያንዳንዱ ድርጅት በተለይ ይዘጋጃሉ。':'Our services include: (1) branded pens, notebooks, key chains and promotional products; (2) personalized thank-you postcards in Amharic and English, with other local languages where needed; (3) guest gift packages and Ethiopian Welcome items such as coffee gifts, woven crafts, netela and local products; (4) QR-based digital loyalty registration; (5) customized Silver, Gold and Platinum membership levels, points and rewards; and (6) programme performance reviews. Packages, quantities and prices are tailored to each business.';
+  if(/loyalty|point|qr|reward|member|loyal|ታማኝ|ነጥብ|level|ደረጃ/.test(q))return 'In the Guest Loyalty section, a demo member can see their current level, available points, lifetime points, visits, progress to the next level and a points activity history. The demo adds 20 points per sample visit and shows a sample 50-point reward. Silver, Gold (200 points) and Platinum (500 points) are examples only. Real earning rules and benefits are set by each partner, and live account / QR functionality requires a secure production platform.';
+  if(/partner|hotel|restaurant|resort|business|join|partnership|አጋር|ሆቴል/.test(q))return 'We would be happy to discuss a partnership. Use the “Partner With Us” section on this website to prepare an enquiry summary with your business and contact details. In this demo, the enquiry is not sent online.';
+  if(/price|cost|budget|payment|fee|ብር|ዋጋ/.test(q))return 'Pricing depends on the products, quantities, branding requirements and loyalty services selected. We prepare a customized quotation after understanding your business needs. No fixed prices are published in this demo.';
+  if(/contact|email|phone|call|reach|አግኙ/.test(q))return 'Please use the “Partner With Us” section to prepare your enquiry. This demo does not yet have a connected email, phone support or live enquiry submission.';
+  if(/website|live|secure|password|database|online|security/.test(q))return 'This is an interactive website demo. It is not yet a live production service and does not have secure user accounts, a central database or real-time AI support. Those features need to be implemented before collecting real guest information.';
+  if(/thank|thanks|ጨርስ/.test(q))return 'You’re welcome! Thank you for your interest in Honored Guest Keepsakes.';
+  return 'Thanks for your question. I can help with branded gifts, thank-you postcards, guest loyalty programmes, partnership enquiries and general pricing information. Please ask me about one of these topics, or use the Partner With Us section.';
+ }
+ function send(text){const clean=text.trim();if(!clean)return;add(clean,'user');input.value='';setTimeout(()=>add(answer(clean),'bot'),180)}
+ document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();send(input.value)});
+ messages.querySelectorAll('.chatQuick').forEach(b=>b.addEventListener('click',()=>send(b.dataset.q)));
+})();
+</script>
+
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  let language = 'en';
+  const AM = {
+    'THOUGHTFUL GUEST GIFTS · MEMORABLE EXPERIENCES · REASONS TO RETURN':'የታሰቡ የእንግዳ ስጦታዎች · የማይረሱ ተሞክሮዎች · እንደገና ለመመለስ ምክንያቶች',
+    'Hospitality appreciation & loyalty':'የእንግዳ አቀባበል፣ አድናቆት እና ታማኝነት', 'Home':'መነሻ', 'Our Services':'አገልግሎቶቻችን', 'Guest Loyalty':'የደንበኛ ታማኝነት', 'Partner With Us':'አጋር ይሁኑ',
+    'A better way to say thank you':'ምስጋናን የሚገልጽ የተሻለ መንገድ', 'A thoughtful gift.':'በጥንቃቄ የተመረጠ ስጦታ።', 'A lasting connection.':'ዘላቂ ግንኙነት።',
+    'We help hotels, restaurants, resorts, lodges and service businesses turn guest appreciation into lasting relationships through branded keepsakes and digital loyalty experiences.':'ሆቴሎች፣ ሬስቶራንቶች፣ ሪዞርቶች፣ ሎጆች እና ሌሎች አገልግሎት ሰጪ ድርጅቶች በብራንድ የተዘጋጁ የማስታወሻ ስጦታዎችና ዲጂታል የታማኝነት ፕሮግራሞች አማካኝነት ከእንግዶቻቸው ጋር ዘላቂ ግንኙነት እንዲፈጥሩ እናግዛለን።',
+    'Become a Partner':'አጋር ይሁኑ', 'Explore Guest Loyalty':'የደንበኛ ታማኝነትን ይመልከቱ', 'Thank you for staying with us':'ከእኛ ጋር ስለቆዩ እናመሰግናለን', 'A reason to return ♡':'እንደገና ለመመለስ ምክንያት ♡',
+    'What we do':'የምንሰራው', 'Small gestures. Meaningful returns.':'ትንንሽ ተግባራት። ትልቅ ትርጉም ያላቸው ውጤቶች።', 'A joined-up guest experience that supports your brand before, during and after every visit.':'ከእያንዳንዱ ጉብኝት በፊት፣ በጉብኝቱ ወቅት እና ከጉብኝቱ በኋላ ብራንድዎን የሚደግፍ የተቀናጀ የእንግዳ ተሞክሮ።',
+    'Branded Keepsakes':'በብራንድ የተዘጋጁ የማስታወሻ ስጦታዎች', 'Thoughtful gifts, postcards, pens and practical items personalized with your business identity.':'በድርጅትዎ መለያ የተበጁ ስጦታዎች፣ ፖስታ ካርዶች፣ እስክሪብቶችና ጠቃሚ ዕቃዎች።',
+    'Guest Appreciation':'ለእንግዶች አድናቆት', 'Memorable thank-you messages and departure gifts that make guests feel recognized.':'እንግዶች እንደተከበሩ እንዲሰማቸው የሚያደርጉ የምስጋና መልዕክቶችና የመሸኛ ስጦታዎች።',
+    'Digital Loyalty':'ዲጂታል ታማኝነት', 'A QR-led guest journey with points, membership levels and rewards configured for each partner.':'ለእያንዳንዱ አጋር በተዘጋጀ QR ኮድ፣ ነጥቦች፣ የአባልነት ደረጃዎችና ሽልማቶች የሚመራ የእንግዳ ጉዞ።',
+    'Make every visit count.':'እያንዳንዱ ጉብኝት ትርጉም ይኑረው።', 'Build guest relationships that continue after checkout.':'ከቆይታ መጨረሻ በኋላም የሚቀጥል ከእንግዶች ጋር ግንኙነት ይገንቡ።', 'Start a Partnership':'አጋርነት ይጀምሩ', 'How it works':'እንዴት ይሰራል?', 'From welcome to return visit':'ከአቀባበል እስከ ተመላሽ ጉብኝት',
+    'Welcome':'አቀባበል', 'Guests receive a branded keepsake or appreciation card from your business.':'እንግዶች ከድርጅትዎ በብራንድ የተዘጋጀ የማስታወሻ ስጦታ ወይም የአድናቆት ካርድ ይቀበላሉ።', 'Connect':'ያገናኙ', 'They scan your business QR and join your customized loyalty programme.':'የድርጅትዎን QR ኮድ በመቃኘት በተዘጋጀው የታማኝነት ፕሮግራም ይመዘገባሉ።', 'Reward':'ይሸለሙ', 'Eligible visits or purchases earn points that can unlock benefits and encourage returns.':'ብቁ የሆኑ ጉብኝቶች ወይም ግዢዎች ጥቅሞችን የሚከፍቱና ተመላሽ ጉብኝትን የሚያበረታቱ ነጥቦችን ያስገኛሉ።',
+    'Our services':'አገልግሎቶቻችን', 'One guest experience, thoughtfully connected.':'የተቀናጀና በጥንቃቄ የተዘጋጀ የእንግዳ ተሞክሮ።', 'We combine branded products, personal appreciation and a digital loyalty journey. Every package is tailored to the partner business, its guests, brand identity and budget.':'በብራንድ የተዘጋጁ ምርቶችን፣ የግል አድናቆትንና ዲጂታል የታማኝነት ጉዞን እናጣምራለን። እያንዳንዱ ፓኬጅ ከአጋሩ ድርጅት፣ ከእንግዶቹ፣ ከብራንድ መለያውና ከበጀቱ ጋር እንዲስማማ ይዘጋጃል።',
+    '1. Branded Promotional Products':'1. በብራንድ የተዘጋጁ የማስታወቂያ ምርቶች', 'Useful, high-quality items customized with your business name, logo and brand colours. They keep your brand visible after a guest leaves.':'በድርጅትዎ ስም፣ አርማና የብራንድ ቀለሞች የተበጁ ጠቃሚና ጥራት ያላቸው ዕቃዎች። እንግዳው ከሄደ በኋላም ብራንድዎን እንዲታወስ ያግዛሉ።',
+    'Branded pens, notebooks and stationery.':'በብራንድ የተዘጋጁ እስክሪብቶች፣ ደብተሮችና የጽሕፈት መሳሪያዎች።', 'Key chains, travel accessories and practical keepsakes.':'የቁልፍ መያዣዎች፣ የጉዞ መለዋወጫዎችና ጠቃሚ የማስታወሻ ዕቃዎች።', 'Conference folders, event gifts and items for VIP or business guests.':'የኮንፈረንስ ፋይሎች፣ የዝግጅት ስጦታዎችና ለVIP ወይም ለንግድ እንግዶች የሚሆኑ ዕቃዎች።', 'Design and quantities selected to suit your audience and budget.':'ከደንበኞችዎና ከበጀትዎ ጋር የሚስማማ ዲዛይንና ብዛት ይመረጣል።',
+    '2. Thank-you Cards & Guest Appreciation':'2. የምስጋና ካርዶችና የእንግዳ አድናቆት', 'Personalized postcards and appreciation notes for checkout, the end of a service, special occasions or follow-up messages.':'ለቼክ-አውት፣ አገልግሎት ሲጠናቀቅ፣ ልዩ በዓላት ወይም ለቀጣይ መልዕክቶች የተበጁ ፖስታ ካርዶችና የአድናቆት ማስታወሻዎች።', 'Business logo, name and brand colours take priority in the design.':'በዲዛይኑ ውስጥ የድርጅቱ አርማ፣ ስምና የብራንድ ቀለሞች ቅድሚያ ይኖራቸዋል።', 'Guest name and a warm, customized thank-you message.':'የእንግዳው ስምና ሞቅ ያለ የግል የምስጋና መልዕክት።', 'Amharic and English options, with Afaan Oromoo or Tigrigna where appropriate.':'የአማርኛና የእንግሊዝኛ አማራጮች፤ እንደአስፈላጊነቱ አፋን ኦሮሞ ወይም ትግርኛም።', 'QR code can be printed on the card to connect guests to the loyalty programme.':'እንግዶችን ከታማኝነት ፕሮግራሙ ለማገናኘት QR ኮድ በካርዱ ላይ ሊታተም ይችላል።',
+    '3. Guest Gifts & Ethiopian Welcome Collection':'3. የእንግዳ ስጦታዎችና የኢትዮጵያ አቀባበል ስብስብ', 'Curated gifts selected according to the guest profile, the location of the business and the amount the partner wishes to spend.':'እንደ እንግዳው አይነት፣ እንደ ድርጅቱ አካባቢና አጋሩ ሊያወጣ በሚፈልገው በጀት የሚመረጡ ስጦታዎች።', 'Coffee ceremony gifts: mini jebena, sini cups and locally roasted coffee.':'የቡና ስነ-ስርዓት ስጦታዎች፦ ትንንሽ ጀበና፣ ሲኒዎችና በአካባቢ የተቆላ ቡና።', 'Handcrafted keepsakes: woven coasters, small baskets, netela, leather or wooden accessories.':'በእጅ የተሰሩ የማስታወሻ ዕቃዎች፦ የተሸመኑ ኮስተሮች፣ ትንንሽ ቅርጫቶች፣ ነጠላ፣ የቆዳ ወይም የእንጨት መለዋወጫዎች።', 'Local products: honey, spice blends and tea in appropriately packaged containers.':'የአካባቢ ምርቶች፦ ማር፣ የቅመማ ቅመም ድብልቆችና ሻይ በተገቢው ማሸጊያ።', 'Stationery, illustrated postcards and reusable gift boxes.':'የጽሕፈት መሳሪያዎች፣ ስዕላዊ ፖስታ ካርዶችና እንደገና ሊጠቀሙባቸው የሚችሉ የስጦታ ሳጥኖች።',
+    '4. QR Code & Digital Loyalty Journey':'4. QR ኮድና ዲጂታል የታማኝነት ጉዞ', 'A proposed guest journey that links a printed QR code to a digital member profile and the partner\'s loyalty programme.':'የታተመ QR ኮድን ከዲጂታል የአባል መገለጫና ከአጋሩ የታማኝነት ፕሮግራም የሚያገናኝ የተጠቆመ የእንግዳ ጉዞ።', 'Guests scan a partner-specific QR code and register.':'እንግዶች ለአጋሩ የተዘጋጀውን QR ኮድ በመቃኘት ይመዘገባሉ።', 'Eligible visits, bookings or purchases earn points under agreed rules.':'በተስማሙባቸው ደንቦች መሰረት ብቁ ጉብኝቶች፣ ቦታ ማስያዣዎች ወይም ግዢዎች ነጥብ ያስገኛሉ።', 'Members can check points, visits, membership level and available rewards.':'አባላት ነጥቦቻቸውን፣ ጉብኝቶቻቸውን፣ የአባልነት ደረጃቸውንና ያሉ ሽልማቶችን ማየት ይችላሉ።', 'Phone number, SMS or Telegram access can be explored for guests who prefer alternatives to QR registration.':'QR ከመቃኘት ይልቅ ሌላ አማራጭ ለሚመርጡ እንግዶች በስልክ ቁጥር፣ SMS ወይም Telegram መግባት ሊመረመር ይችላል።',
+    '5. Membership Levels & Rewards':'5. የአባልነት ደረጃዎችና ሽልማቶች', 'Silver, Gold and Platinum-style levels encourage repeat visits and recognize returning guests.':'Silver፣ Gold እና Platinum የመሳሰሉ ደረጃዎች ተመላሽ ጉብኝትን ያበረታታሉ እና ተመላሽ እንግዶችን ያከብራሉ።', 'Each partner sets the points required for each level.':'እያንዳንዱ አጋር ለእያንዳንዱ ደረጃ የሚያስፈልጉትን ነጥቦች ይወስናል።', 'Possible benefits include discounts, special offers, welcome treats or premium recognition.':'ሊኖሩ የሚችሉ ጥቅሞች ቅናሾች፣ ልዩ ቅናሽ አቅርቦቶች፣ የአቀባበል ስጦታዎች ወይም ልዩ እውቅናን ያካትታሉ።', 'Reward conditions, redemption rules and expiry terms are agreed before launch.':'የሽልማት ሁኔታዎች፣ የመጠቀሚያ ደንቦችና የማብቂያ ጊዜዎች ፕሮግራሙ ከመጀመሩ በፊት ይስማማሉ።', 'Illustrative demo thresholds are Silver: 0, Gold: 200 and Platinum: 500 points.':'የምሳሌ የሙከራ መጠኖች፦ Silver: 0፣ Gold: 200 እና Platinum: 500 ነጥቦች።',
+    '6. Programme Insights & Review':'6. የፕሮግራም መረጃ ትንተናና ግምገማ', 'Once the live platform is implemented, participating businesses can review performance and improve their programme.':'በቀጥታ የሚሰራው መድረክ ከተገነባ በኋላ ተሳታፊ ድርጅቶች አፈጻጸሙን ገምግመው ፕሮግራማቸውን ማሻሻል ይችላሉ።', 'Promotional products and appreciation gifts distributed.':'የተሰራጩ የማስታወቂያ ምርቶችና የአድናቆት ስጦታዎች።', 'QR scans, new registrations and active loyalty members.':'የQR ኮድ ቅኝቶች፣ አዲስ ምዝገባዎችና ንቁ የታማኝነት አባላት።', 'Points earned, rewards redeemed and repeat visits or bookings.':'የተገኙ ነጥቦች፣ የተወሰዱ ሽልማቶችና ተደጋጋሚ ጉብኝቶች ወይም ቦታ ማስያዣዎች።', 'Guest feedback and satisfaction indicators.':'የእንግዶች አስተያየትና የእርካታ መለኪያዎች።',
+    'Gift package examples':'የስጦታ ፓኬጅ ምሳሌዎች', 'Choose the level that fits your guests.':'ለእንግዶችዎ የሚስማማውን ደረጃ ይምረጡ።', 'These are package concepts. Final items and prices are agreed after consultation and quoted in ETB.':'እነዚህ የፓኬጅ ሀሳቦች ናቸው። የመጨረሻ ዕቃዎችና ዋጋዎች ከምክክር በኋላ ተስማምተው በETB ይቀርባሉ።', 'Essential':'መሰረታዊ', 'Simple appreciation':'ቀላል አድናቆት', 'A branded pen or key chain, a personalized thank-you postcard with QR code, and the guest\'s name on the card.':'በብራንድ የተዘጋጀ እስክሪብቶ ወይም የቁልፍ መያዣ፣ የተበጀ የምስጋና ፖስታ ካርድ ከQR ኮድ ጋር፣ እና በካርዱ ላይ የእንግዳው ስም።', 'Standard':'መደበኛ', 'A local touch':'የአካባቢ ጣዕም', 'A selected local gift such as coffee or a woven coaster, bilingual postcard, branded packaging and QR code.':'እንደ ቡና ወይም የተሸመነ ኮስተር ያለ የአካባቢ ስጦታ፣ በሁለት ቋንቋ የተዘጋጀ ፖስታ ካርድ፣ በብራንድ የተሸጠ ማሸጊያና QR ኮድ።', 'Premium':'ፕሪሚየም', 'Memorable welcome set':'የማይረሳ የአቀባበል ስብስብ', 'A fuller Ethiopian Welcome gift set, guest name on the gift, reusable gift box, QR code and a loyalty welcome offer.':'የተሟላ የኢትዮጵያ አቀባበል የስጦታ ስብስብ፣ በስጦታው ላይ የእንግዳው ስም፣ እንደገና ሊጠቀሙበት የሚችሉ የስጦታ ሳጥን፣ QR ኮድና የታማኝነት አቀባበል ጥቅም።',
+    'Designed around your business.':'በድርጅትዎ ፍላጎት ዙሪያ የተዘጋጀ።', 'We discuss your brand, guests, quantities, languages, rewards and budget before preparing a tailored proposal.':'ለእርስዎ የተበጀ ሀሳብ ከማዘጋጀታችን በፊት ስለ ብራንድዎ፣ እንግዶችዎ፣ ብዛቶች፣ ቋንቋዎች፣ ሽልማቶችና በጀት እንወያያለን።', 'Request a tailored proposal':'ለእርስዎ የተበጀ ሀሳብ ይጠይቁ', 'Important:':'አስፈላጊ፦', 'This website is an interactive demonstration. Live QR codes, secure guest accounts, automatic point awards, payment integrations and programme reporting require a production platform to be built and connected. Point thresholds and rewards shown here are examples, not a universal offer.':'ይህ ድረ-ገጽ በመስተጋብር የሚሰራ ማሳያ ነው። በቀጥታ የሚሰሩ QR ኮዶች፣ ደህንነቱ የተጠበቁ የእንግዳ መለያዎች፣ አውቶማቲክ የነጥብ ሽልማት፣ የክፍያ ማገናኛዎችና የፕሮግራም ሪፖርት ለመስራት የምርት ደረጃ መድረክ መገንባትና ማገናኘት ያስፈልጋል። እዚህ የሚታዩ የነጥብ መጠኖችና ሽልማቶች ምሳሌዎች ብቻ ናቸው።',
+    'Explore partner businesses':'የአጋር ድርጅቶችን ይመልከቱ', 'Sample business profiles':'የምሳሌ የድርጅት መገለጫዎች', 'Explore example hospitality businesses, their contact details and the services or facilities they offer.':'የምሳሌ የሆቴልና የእንግዳ አገልግሎት ድርጅቶችን፣ የመገኛ መረጃቸውንና የሚያቀርቡትን አገልግሎቶች ይመልከቱ።', 'Choose a sample business':'የምሳሌ ድርጅት ይምረጡ', 'Explore services & facilities':'አገልግሎቶችና መገልገያዎችን ይመልከቱ', 'Partner information and photos shown here are illustrative sample content. Each participating business should provide its verified address, phone, website, menu, room details, prices and real service photos.':'እዚህ የሚታዩት የአጋር መረጃዎችና ፎቶዎች የምሳሌ ይዘቶች ናቸው። እያንዳንዱ ተሳታፊ ድርጅት የተረጋገጠ አድራሻ፣ ስልክ፣ ድረ-ገጽ፣ ሜኑ፣ የክፍል ዝርዝር፣ ዋጋዎችና እውነተኛ የአገልግሎት ፎቶዎችን ማቅረብ አለበት።',
+    'Guest loyalty portal · interactive demo':'የደንበኛ ታማኝነት ፖርታል · የሙከራ ማሳያ', 'Your visits deserve a little more.':'ጉብኝቶችዎ ተጨማሪ እውቅና ይገባቸዋል።', 'Register a demo profile to see your current membership level, available points, lifetime points, visits and progress towards the next level.':'የአሁኑን የአባልነት ደረጃ፣ ያሉ ነጥቦችን፣ በአጠቃላይ የሰበሰቡትን ነጥብ፣ የጉብኝት ብዛትና ወደ ቀጣዩ ደረጃ ያለዎትን እድገት ለማየት የሙከራ መለያ ይፍጠሩ።', 'Create your member profile':'የአባልነት መገለጫዎን ይፍጠሩ', 'Enter sample details to try the guest experience.':'የእንግዳ ተሞክሮውን ለመሞከር የምሳሌ መረጃ ያስገቡ።', 'Guest':'እንግዳ', 'Full name':'ሙሉ ስም', 'Email address':'የኢሜይል አድራሻ', 'Profile photo':'የመገለጫ ፎቶ', 'Choose a photo to display on your member dashboard (demo only).':'በአባልነት ዳሽቦርድዎ ላይ እንዲታይ ፎቶ ይምረጡ (የሙከራ ብቻ)።', 'Partner business':'አጋር ድርጅት', 'Sample Partner Hotel':'የምሳሌ አጋር ሆቴል', 'Sample Restaurant':'የምሳሌ ሬስቶራንት', 'Sample Resort':'የምሳሌ ሪዞርት', 'Sample Lodge':'የምሳሌ ሎጅ', 'Sample Spa':'የምሳሌ ስፓ', 'I agree to create this sample loyalty profile for demonstration purposes.':'ይህን የሙከራ የታማኝነት መገለጫ ለማሳያ ዓላማ ለመፍጠር እስማማለሁ።', 'Create Demo Profile':'የሙከራ መገለጫ ይፍጠሩ', 'Demo only: do not enter sensitive or private information. Your sample profile and points are saved only in this browser on this device. This is not a live membership account.':'የሙከራ ብቻ፦ ሚስጥራዊ ወይም የግል መረጃ አያስገቡ። የሙከራ መገለጫዎና ነጥቦችዎ በዚህ መሳሪያ በዚህ ብራውዘር ውስጥ ብቻ ይቀመጣሉ። ይህ በቀጥታ የሚሰራ የአባልነት መለያ አይደለም።',
+    'Your loyalty dashboard':'የታማኝነት ዳሽቦርድዎ', 'Register above to create a sample profile.':'የሙከራ መገለጫ ለመፍጠር ከላይ ይመዝገቡ።', 'Not enrolled':'አልተመዘገቡም', 'Your name':'ስምዎ', 'No email saved':'ኢሜይል አልተቀመጠም', 'No partner selected':'አጋር አልተመረጠም', 'AVAILABLE POINTS':'ያሉ ነጥቦች', 'LIFETIME POINTS':'በአጠቃላይ የተሰበሰቡ ነጥቦች', 'VISITS':'ጉብኝቶች', 'POINTS TO NEXT LEVEL':'ለቀጣዩ ደረጃ የሚያስፈልጉ ነጥቦች', 'Progress to Gold':'ወደ Gold ደረጃ ያለ እድገት', 'Your membership progress will appear after registration.':'ከተመዘገቡ በኋላ የአባልነት እድገትዎ ይታያል።', 'Your current member benefit':'የአሁኑ የአባልነት ጥቅምዎ', 'Join to view':'ለማየት ይቀላቀሉ', 'Your participating business will define the offers and rewards available at each level.':'እያንዳንዱ ደረጃ የሚኖሩትን ቅናሾችና ሽልማቶች አጋር ድርጅትዎ ይወስናል።', 'Add Demo Visit (+20 points)':'የሙከራ ጉብኝት ጨምር (+20 ነጥብ)', 'Reset Demo':'የሙከራ መረጃ ዳግም አስጀምር', 'Sample reward':'የምሳሌ ሽልማት', '50 points':'50 ነጥቦች', 'Use 50 available points to redeem this illustrative sample reward. Actual rewards and conditions are set by each partner.':'ይህን የምሳሌ ሽልማት ለመውሰድ ከያሉዎት 50 ነጥቦች ይጠቀሙ። እውነተኛ ሽልማቶችና ሁኔታዎች በእያንዳንዱ አጋር ይወሰናሉ።', 'Redeem Sample Reward':'የምሳሌ ሽልማት ይውሰዱ', 'Your points activity':'የነጥብ እንቅስቃሴዎ', 'A recent record of points earned and rewards used in this demo.':'በዚህ ሙከራ የተገኙ ነጥቦችና የተወሰዱ ሽልማቶች የቅርብ መዝገብ።', 'No activity yet. Register and add a demo visit to see your points history.':'ገና ምንም እንቅስቃሴ የለም። የነጥብ ታሪክዎን ለማየት ይመዝገቡና የሙከራ ጉብኝት ያክሉ።', 'Membership levels':'የአባልነት ደረጃዎች', 'The example thresholds below are for demonstration. Your actual partner business may use different rules and benefits.':'ከታች ያሉት የነጥብ መጠኖች ለማሳያ ብቻ ናቸው። እውነተኛው አጋር ድርጅትዎ የተለያዩ ደንቦችና ጥቅሞች ሊኖሩት ይችላሉ።', '0 points':'0 ነጥቦች', '200 points':'200 ነጥቦች', '500 points':'500 ነጥቦች', 'Welcome offer and member updates.':'የአቀባበል ቅናሽና የአባል መረጃ ዝመናዎች።', 'Example member discount or special offer.':'የምሳሌ የአባል ቅናሽ ወይም ልዩ አቅርቦት።', 'Example premium recognition or added benefit.':'የምሳሌ ልዩ እውቅና ወይም ተጨማሪ ጥቅም።', 'The patterned QR-style graphic elsewhere on this demo is not scannable. A unique, working QR code, secure online profiles and accurate real-time point updates must be configured on a live platform.':'በዚህ ማሳያ ውስጥ ያለው የQR የሚመስል ምስል ሊቃኝ አይችልም። ልዩና በትክክል የሚሰራ QR ኮድ፣ ደህንነቱ የተጠበቁ የመስመር ላይ መገለጫዎችና ትክክለኛ የነጥብ ዝመናዎች በቀጥታ የሚሰራ መድረክ ላይ መዋቀር አለባቸው።',
+    'Partner with us':'አጋር ይሁኑ', 'Let’s create a better guest experience together.':'አብረን የተሻለ የእንግዳ ተሞክሮ እንፍጠር።', 'Share the details of your business, guests and service requirements so we can prepare a proposal that fits your brand and budget.':'ከብራንድዎና ከበጀትዎ ጋር የሚስማማ ሀሳብ እንድናዘጋጅ ስለ ድርጅትዎ፣ እንግዶችዎና የአገልግሎት ፍላጎቶችዎ ዝርዝር ያጋሩን።', 'Business & contact information':'የድርጅትና የመገኛ መረጃ', 'Business name *':'የድርጅት ስም *', 'Business type *':'የድርጅት አይነት *', 'Hotel':'ሆቴል', 'Restaurant / Café':'ሬስቶራንት / ካፌ', 'Resort / Lodge':'ሪዞርት / ሎጅ', 'Spa / Wellness':'ስፓ / የጤና እና ደህንነት አገልግሎት', 'Conference / Event venue':'የኮንፈረንስ / ዝግጅት ቦታ', 'Wedding / Event venue':'የሰርግ / ዝግጅት ቦታ', 'Tourism business':'የቱሪዝም ድርጅት', 'Other':'ሌላ', 'City / Country *':'ከተማ / አገር *', 'Contact person *':'የመገናኛ ሰው *', 'Position / Role':'የስራ ድርሻ / ሀላፊነት', 'Business email *':'የድርጅት ኢሜይል *', 'Phone / WhatsApp':'ስልክ / WhatsApp', 'Website or social media link':'ድረ-ገጽ ወይም የማህበራዊ ሚዲያ አገናኝ', 'Which services are you interested in? *':'የትኞቹን አገልግሎቶች ይፈልጋሉ? *', 'Branded pens, notebooks & promotional products':'በብራንድ የተዘጋጁ እስክሪብቶች፣ ደብተሮችና የማስታወቂያ ምርቶች', 'Thank-you cards & personalized postcards':'የምስጋና ካርዶችና የተበጁ ፖስታ ካርዶች', 'Guest appreciation gifts & gift packages':'የእንግዳ አድናቆት ስጦታዎችና የስጦታ ፓኬጆች', 'QR digital loyalty programme':'QR ዲጂታል የታማኝነት ፕሮግራም', 'Membership levels, points & rewards':'የአባልነት ደረጃዎች፣ ነጥቦችና ሽልማቶች', 'Complete package: gifts + loyalty':'ሙሉ ፓኬጅ፦ ስጦታዎች + ታማኝነት', 'Approx. guests / customers per month':'በወር የሚገመቱ እንግዶች / ደንበኞች', 'Estimated gift / card quantity':'የሚገመት የስጦታ / ካርድ ብዛት', 'Package preference':'የፓኬጅ ምርጫ', 'Not sure — please advise':'እርግጠኛ አይደለሁም — እባክዎ ይምከሩኝ', 'Customized package':'የተበጀ ፓኬጅ', 'Estimated budget (ETB)':'የሚገመት በጀት (ETB)', 'Who are your main guests / customers?':'ዋና ዋና እንግዶችዎ / ደንበኞችዎ እነማን ናቸው?', 'Preferred gift items, branding, language or design ideas':'የሚመርጧቸው ስጦታዎች፣ ብራንዲንግ፣ ቋንቋ ወይም የዲዛይን ሀሳቦች', 'Loyalty programme requirements (optional)':'የታማኝነት ፕሮግራም መስፈርቶች (አማራጭ)', 'Other requirements / target launch date':'ሌሎች መስፈርቶች / የሚጀመርበት ቀን', 'I confirm that I am providing these business details voluntarily for this sample partnership enquiry.':'እነዚህን የድርጅት መረጃዎች ለዚህ የምሳሌ የአጋርነት ጥያቄ በፈቃዴ እያቀረብኩ መሆኔን አረጋግጣለሁ።', 'Create Detailed Enquiry Summary':'ዝርዝር የጥያቄ ማጠቃለያ ይፍጠሩ', 'This demo creates a summary on this device only. It does not email, upload or submit the enquiry to Honored Guest Keepsakes.':'ይህ ማሳያ ማጠቃለያውን በዚህ መሳሪያ ላይ ብቻ ይፈጥራል። ጥያቄውን በኢሜይል አይልክም፣ አይጭንም ወይም ወደ Honored Guest Keepsakes አያስገባም።', 'How we prepare your service':'አገልግሎትዎን እንዴት እናዘጋጃለን', '01 · Understand your business':'01 · ድርጅትዎን መረዳት', 'Review your services, brand identity, customer profile, guest volume, objectives and budget.':'አገልግሎቶችዎን፣ የብራንድ መለያዎን፣ የደንበኞች አይነትን፣ የእንግዶች ብዛትን፣ ዓላማዎችንና በጀትን እንገመግማለን።', '02 · Select products and gifts':'02 · ምርቶችንና ስጦታዎችን መምረጥ', 'Recommend promotional items, appreciation cards, local gift options, quantities and packaging.':'የማስታወቂያ ዕቃዎችን፣ የአድናቆት ካርዶችን፣ የአካባቢ ስጦታ አማራጮችን፣ ብዛቶችንና ማሸጊያዎችን እንመክራለን።', '03 · Define loyalty rules':'03 · የታማኝነት ደንቦችን መወሰን', 'Agree QR registration, eligible visits or purchases, points, levels, rewards and redemption rules.':'የQR ምዝገባን፣ ብቁ ጉብኝቶችን ወይም ግዢዎችን፣ ነጥቦችን፣ ደረጃዎችን፣ ሽልማቶችንና የመውሰጃ ደንቦችን እንስማማለን።', '04 · Approve design and quotation':'04 · ዲዛይንና የዋጋ ጥቅስ ማጽደቅ', 'Review sample designs, materials, quantities, delivery and a customized quotation in ETB.':'የምሳሌ ዲዛይኖችን፣ ቁሳቁሶችን፣ ብዛቶችን፣ ማድረሻንና በETB የተዘጋጀ የዋጋ ጥቅስን እንገመግማለን።', '05 · Prepare and review':'05 · ማዘጋጀትና መገምገም', 'Plan production, distribution, staff processes and performance review for the live programme.':'ለቀጥታ ፕሮግራሙ ምርትን፣ ስርጭትን፣ የሰራተኞች ሂደቶችንና የአፈጻጸም ግምገማን እናቅዳለን።', 'Pricing depends on selected products, quantities, materials, printing, packaging and digital platform features. A detailed quotation is prepared after consultation.':'ዋጋው በተመረጡ ምርቶች፣ ብዛት፣ ቁሳቁሶች፣ ህትመት፣ ማሸጊያና የዲጂታል መድረክ ባህሪያት ይወሰናል። ዝርዝር የዋጋ ጥቅስ ከምክክር በኋላ ይዘጋጃል።',
+    'A thoughtful gift, a lasting impression, a reason to return.':'በጥንቃቄ የተመረጠ ስጦታ፣ ዘላቂ ትዝታ፣ እንደገና ለመመለስ ምክንያት።', 'Branded keepsakes · Guest appreciation · Digital loyalty programme':'በብራንድ የተዘጋጁ ስጦታዎች · የእንግዳ አድናቆት · ዲጂታል የታማኝነት ፕሮግራም', '💬 Chat with us':'💬 ያነጋግሩን', 'Honored Guest Assistant':'Honored Guest ረዳት', 'Ask about our services':'ስለ አገልግሎቶቻችን ይጠይቁ', 'Our services':'አገልግሎቶቻችን', 'Loyalty programme':'የታማኝነት ፕሮግራም', 'Become a partner':'አጋር ይሁኑ', 'Send':'ላክ', 'Automated demo assistant · No live AI connection':'አውቶማቲክ የሙከራ ረዳት · ከቀጥታ AI ጋር አልተገናኘም',
+    'A sample hotel profile showcasing accommodation, dining and guest facilities.':'የመኖሪያ፣ የምግብና የእንግዳ መገልገያ አገልግሎቶችን የሚያሳይ የምሳሌ ሆቴል መገለጫ።', 'A sample restaurant profile with dining, drinks and guest services.':'የምግብ፣ የመጠጥና የእንግዳ አገልግሎቶችን የሚያሳይ የምሳሌ ሬስቶራንት መገለጫ።', 'A sample resort profile with accommodation, dining, drinks and recreation.':'የመኖሪያ፣ የምግብ፣ የመጠጥና የመዝናኛ አገልግሎቶችን የሚያሳይ የምሳሌ ሪዞርት መገለጫ።', 'A sample lodge profile. Confirm actual facilities and services with the lodge.':'የምሳሌ ሎጅ መገለጫ። ትክክለኛዎቹን መገልገያዎችና አገልግሎቶች ከሎጁ ጋር ያረጋግጡ።', 'A sample wellness partner profile with treatment and relaxation services.':'የህክምና እና የመዝናናት አገልግሎቶችን የሚያሳይ የምሳሌ የጤና አጋር መገለጫ።',
+    'Location: ':'አካባቢ፦ ', 'Hours: ':'የስራ ሰዓት፦ ', 'Phone: ':'ስልክ፦ ', 'Website: ':'ድረ-ገጽ፦ ', 'Restaurant & food':'ሬስቶራንትና ምግብ', 'Breakfast, lunch and dinner; local and international menu.':'ቁርስ፣ ምሳና እራት፤ የአካባቢና የውጭ ሀገር ምግቦች።', 'Drinks & café':'መጠጦችና ካፌ', 'Coffee, tea, fresh juice and non-alcoholic beverages.':'ቡና፣ ሻይ፣ ትኩስ ጁስና አልኮል የሌላቸው መጠጦች።', 'Rooms & beds':'ክፍሎችና አልጋዎች', 'Guest rooms, comfortable beds, private bathrooms and room service.':'የእንግዳ ክፍሎች፣ ምቹ አልጋዎች፣ የግል መታጠቢያ ቤቶችና የክፍል አገልግሎት።', 'Facilities':'መገልገያዎች', 'Sample leisure and guest facilities; confirm availability with the hotel.':'የምሳሌ የመዝናኛና የእንግዳ መገልገያዎች፤ መኖራቸውን ከሆቴሉ ያረጋግጡ።', 'Wellness':'ጤናና ደህንነት', 'Spa and wellness services where offered.':'ስፓና የጤና አገልግሎቶች በሚቀርቡበት ቦታ።', 'Events & meetings':'ዝግጅቶችና ስብሰባዎች', 'Meeting rooms and event support, subject to booking.':'በቦታ ማስያዝ መሰረት የስብሰባ ክፍሎችና የዝግጅት ድጋፍ።',
+    'Food & menu':'ምግብና ሜኑ', 'Ethiopian dishes, international meals, vegetarian options and desserts.':'የኢትዮጵያ ምግቦች፣ የውጭ ሀገር ምግቦች፣ የአትክልት ምግቦችና ጣፋጮች።', 'Drinks':'መጠጦች', 'Coffee, tea, fresh juices, soft drinks and signature beverages.':'ቡና፣ ሻይ፣ ትኩስ ጁሶች፣ ለስላሳ መጠጦችና ልዩ መጠጦች።', 'Dining area':'የመመገቢያ ቦታ', 'Indoor and outdoor seating; capacity confirmed by the restaurant.':'የውስጥና የውጭ መቀመጫዎች፤ የመቀመጫ አቅሙን ሬስቶራንቱ ያረጋግጣል።', 'Events & catering':'ዝግጅቶችና የምግብ አቅርቦት', 'Group dining, celebrations and catering by arrangement.':'የቡድን ምግብ፣ በዓላትና በስምምነት የሚቀርብ የምግብ አቅርቦት።', 'Food & dining':'ምግብና መመገብ', 'Restaurant meals and local specialities.':'የሬስቶራንት ምግቦችና የአካባቢ ልዩ ምግቦች።', 'Recreation':'መዝናኛ', 'Outdoor relaxation and activities, depending on location.':'እንደ አካባቢው ሁኔታ የውጭ መዝናኛና እንቅስቃሴዎች።', 'Food':'ምግብ', 'Local and seasonal meals where available.':'ባሉበት ቦታ የአካባቢና የወቅቱ ምግቦች።', 'Beds & rooms':'አልጋዎችና ክፍሎች', 'Lodge accommodation and sleeping facilities.':'የሎጅ መኖሪያና የመኝታ መገልገያዎች።', 'Spa treatments':'የስፓ አገልግሎቶች', 'Wellness and relaxation treatments by appointment.':'በቀጠሮ የሚቀርቡ የጤናና የመዝናናት አገልግሎቶች።', 'Refreshments':'ቀላል መጠጦች', 'Water, tea and refreshments where offered.':'በሚቀርቡበት ቦታ ውሃ፣ ሻይና ቀላል መጠጦች።', 'Relaxation facilities':'የመዝናኛ መገልገያዎች', 'Rest and relaxation areas, depending on the spa.':'እንደ ስፓው አይነት የእረፍትና የመዝናኛ ቦታዎች።',
+    'No activity yet. Add a demo visit to see your points history.':'ገና ምንም እንቅስቃሴ የለም። የነጥብ ታሪክዎን ለማየት የሙከራ ጉብኝት ያክሉ።', 'Register above to create a sample profile.':'የሙከራ መገለጫ ለመፍጠር ከላይ ይመዝገቡ።', 'Please choose an image file.':'እባክዎ የምስል ፋይል ይምረጡ።', 'Please choose an image smaller than 1.5 MB.':'እባክዎ ከ1.5 MB ያነሰ የሆነ ምስል ይምረጡ።', 'Please confirm the demo profile consent.':'እባክዎ የሙከራ መገለጫ ፈቃዱን ያረጋግጡ።', 'Your sample loyalty profile has been created.':'የሙከራ የታማኝነት መገለጫዎ ተፈጥሯል።', 'Sample visit added: +':'የሙከራ ጉብኝት ታክሏል፦ +', ' points.':' ነጥቦች።', 'Sample reward redeemed: 50 points used.':'የምሳሌ ሽልማት ተወስዷል፦ 50 ነጥቦች ተጠቅመዋል።', 'Sample loyalty profile reset.':'የሙከራ የታማኝነት መገለጫ ዳግም ተጀምሯል።', 'No activity yet. Add a demo visit to see your points history.':'ገና ምንም እንቅስቃሴ የለም። የነጥብ ታሪክዎን ለማየት የሙከራ ጉብኝት ያክሉ።',
+    'Your name':'ስምዎ', 'Hotel, restaurant or resort name':'የሆቴል፣ ሬስቶራንት ወይም ሪዞርት ስም', 'City, Country':'ከተማ፣ አገር', 'Full name':'ሙሉ ስም', 'Manager, owner, marketing... ':'ማናጀር፣ ባለቤት፣ የግብይት ሀላፊ...', 'e.g. 500':'ለምሳሌ 500', 'e.g. 200':'ለምሳሌ 200', 'e.g. 20,000–40,000 ETB':'ለምሳሌ 20,000–40,000 ETB', 'For example: local families, international tourists, business travellers, conference attendees, VIP or long-stay guests...':'ለምሳሌ፦ የአካባቢ ቤተሰቦች፣ የውጭ ሀገር ቱሪስቶች፣ የንግድ ተጓዦች፣ የኮንፈረንስ ተሳታፊዎች፣ VIP ወይም ረጅም ጊዜ የሚቆዩ እንግዶች...', 'Tell us about preferred products, logo colours, Amharic / English / Afaan Oromoo / Tigrigna, local crafts, packaging, etc.':'ስለሚመርጧቸው ምርቶች፣ የአርማ ቀለሞች፣ አማርኛ / እንግሊዝኛ / አፋን ኦሮሞ / ትግርኛ፣ የአካባቢ የእጅ ስራዎች፣ ማሸጊያዎች ወዘተ ይንገሩን።', 'What should earn points: stays, bookings, visits or purchases? What benefits or rewards would you like to offer? Any preferred membership levels?':'ነጥብ ምን ላይ ይሰጥ? ቆይታ፣ ቦታ ማስያዝ፣ ጉብኝት ወይስ ግዢ? ምን አይነት ጥቅሞችና ሽልማቶችን ማቅረብ ይፈልጋሉ? የሚመርጡት የአባልነት ደረጃ አለ?', 'Share quantities, delivery location, expected timing, special requests or questions.':'ብዛቶችን፣ የማድረሻ አድራሻን፣ የሚጠበቀውን ጊዜ፣ ልዩ ጥያቄዎችን ወይም ሌሎች ጥያቄዎችን ያጋሩ።', 'Main navigation':'ዋና ማውጫ', 'Honored Guest Keepsakes home':'የHonored Guest Keepsakes መነሻ', 'Open chat assistant':'የውይይት ረዳቱን ክፈት', 'Honored Guest Keepsakes chat assistant':'የHonored Guest Keepsakes ውይይት ረዳት', 'Type your question':'ጥያቄዎን ያስገቡ', 'Close chat':'ውይይቱን ዝጋ', 'Type your question...':'ጥያቄዎን ይጻፉ...', 'Hello! 👋 Welcome to Honored Guest Keepsakes. I can answer questions about our branded gifts, guest appreciation and digital loyalty services. What would you like to know?':'ሰላም! 👋 ወደ Honored Guest Keepsakes በደህና መጡ። ስለ ብራንድ ስጦታዎቻችን፣ ስለ እንግዳ አድናቆትና ስለ ዲጂታል የታማኝነት አገልግሎቶቻችን ጥያቄዎን ልመልስ እችላለሁ። ምን ማወቅ ይፈልጋሉ?', 'Partner business':'አጋር ድርጅት', 'Partner business':'አጋር ድርጅት', '24 hours · sample':'24 ሰዓት · ምሳሌ', 'Daily · sample hours':'በየቀኑ · የምሳሌ ሰዓቶች', 'Reception 24 hours · sample':'መቀበያ 24 ሰዓት · ምሳሌ', 'Contact lodge':'ሎጁን ያነጋግሩ', 'By appointment':'በቀጠሮ', 'Contact business':'ድርጅቱን ያነጋግሩ', 'Not provided':'አልቀረበም', 'Addis Ababa, Ethiopia':'አዲስ አበባ፣ ኢትዮጵያ', 'Accommodation':'የመኖሪያ አገልግሎት', 'Guest rooms, beds and stay packages.':'የእንግዳ ክፍሎች፣ አልጋዎችና የቆይታ ፓኬጆች።', 'Coffee, tea, juices and refreshing beverages.':'ቡና፣ ሻይ፣ ጁሶችና የሚያድሱ መጠጦች።', 'Coffee, tea and refreshments.':'ቡና፣ ሻይና ቀላል መጠጦች።', 'Ethiopia':'ኢትዮጵያ', 'Demo profile created':'የሙከራ መገለጫ ተፈጥሯል', 'Sample eligible visit':'ብቁ የሙከራ ጉብኝት', 'Sample reward redeemed':'የምሳሌ ሽልማት ተወስዷል', 'Please select at least one service.':'እባክዎ ቢያንስ አንድ አገልግሎት ይምረጡ።', 'Detailed partnership enquiry summary':'ዝርዝር የአጋርነት ጥያቄ ማጠቃለያ', 'Review the information below. You can copy it or print it for your records.':'ከታች ያለውን መረጃ ይመልከቱ። ለመዝገብዎ መቅዳት ወይም ማተም ይችላሉ።', 'Business':'ድርጅት', 'Business type':'የድርጅት አይነት', 'Location':'አካባቢ', 'Contact person':'የመገናኛ ሰው', 'Position':'የስራ ድርሻ', 'Email':'ኢሜይል', 'Phone / WhatsApp':'ስልክ / WhatsApp', 'Website / social':'ድረ-ገጽ / ማህበራዊ ሚዲያ', 'Services requested':'የተጠየቁ አገልግሎቶች', 'Guests per month':'በወር የእንግዶች ብዛት', 'Estimated gifts / cards':'የሚገመት የስጦታ / ካርድ ብዛት', 'Package preference':'የፓኬጅ ምርጫ', 'Estimated budget':'የሚገመት በጀት', 'Guest profile':'የእንግዳ መገለጫ', 'Gift / branding preferences':'የስጦታ / ብራንዲንግ ምርጫዎች', 'Loyalty requirements':'የታማኝነት መስፈርቶች', 'Other requirements / launch date':'ሌሎች መስፈርቶች / የመጀመሪያ ቀን', 'Copy Summary':'ማጠቃለያውን ቅዳ', 'Print / Save PDF':'አትም / PDF አስቀምጥ', 'Not provided':'አልቀረበም'
+  };
+  const tr = (text) => language === 'am' ? (AM[text] || text) : text;
+  function applyLanguage(next){
+    language = next === 'am' ? 'am' : 'en';
+    document.documentElement.lang = language;
+    document.title = language==='am' ? 'Honored Guest Keepsakes | የእንግዳ ታማኝነት' : 'Honored Guest Keepsakes | Guest Loyalty';
+    try{localStorage.setItem('hgk_language',language);}catch(e){}
+    const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+    let node;
+    while((node=walker.nextNode())){
+      const parent=node.parentElement;
+      if(!parent || parent.closest('script,style')) continue;
+      if(node.__hgkEnglishText===undefined) node.__hgkEnglishText=node.nodeValue;
+      const original=node.__hgkEnglishText;
+      const trimmed=original.trim();
+      if(!trimmed) continue;
+      const translated=language==='am'?(AM[trimmed]||trimmed):trimmed;
+      const lead=original.match(/^\s*/)?.[0]||'';
+      const tail=original.match(/\s*$/)?.[0]||'';
+      node.nodeValue=lead+translated+tail;
+    }
+    document.querySelectorAll('[placeholder],[aria-label]').forEach(el=>{
+      for(const attr of ['placeholder','aria-label']) if(el.hasAttribute(attr)){
+        const key='__hgk_'+attr;
+        if(el.dataset[key]===undefined) el.dataset[key]=el.getAttribute(attr);
+        const original=el.dataset[key]; el.setAttribute(attr,language==='am'?(AM[original]||original):original);
+      }
+    });
+    $('langEnglish')?.classList.toggle('selected',language==='en');
+    $('langAmharic')?.classList.toggle('selected',language==='am');
+    $('langEnglish')?.setAttribute('aria-pressed',String(language==='en'));
+    $('langAmharic')?.setAttribute('aria-pressed',String(language==='am'));
+    if(typeof renderGuest==='function') renderGuest();
+    if(typeof renderPartnerShowcase==='function') renderPartnerShowcase($('servicePartnerCode')?.value || $('partnerCode')?.value || 'Sample Partner Hotel');
+  }
+
+  const safeRead = (key, fallback) => { try { const value = localStorage.getItem(key); return value ? JSON.parse(value) : fallback; } catch (e) { return fallback; } };
+  const safeWrite = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (e) { return false; } };
+  function toast(message){ const node=$('toast'); if(!node)return; node.textContent=message; node.style.display='block'; clearTimeout(window.__hgkToastTimer); window.__hgkToastTimer=setTimeout(()=>node.style.display='none',2600); }
+  function showPage(id){ document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===id)); document.querySelectorAll('[data-page]').forEach(button=>button.classList.toggle('active',button.dataset.page===id)); window.scrollTo({top:0,behavior:'smooth'}); }
+  document.querySelectorAll('[data-page]').forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.page)));
+  document.querySelectorAll('[data-go]').forEach(button=>button.addEventListener('click',()=>{showPage(button.dataset.go);if(button.dataset.mode){const id={pre:'preBtn',stay:'stayBtn',staff:'staffBtn'}[button.dataset.mode];if(id)document.getElementById(id).click();}}));
+
+  // Guest loyalty demonstration: sample points are stored only in this browser.
+  const LEVELS = [{name:'Silver',min:0,benefit:'Welcome offer and member updates.'},{name:'Gold',min:200,benefit:'Example member discount or special offer.'},{name:'Platinum',min:500,benefit:'Example premium recognition or added benefit.'}];
+  const POINTS_PER_VISIT = 20;
+  const SAMPLE_REWARD_COST = 50;
+  let guest = safeRead('hgk_guest', null);
+  if(guest){
+    guest.points = Number(guest.points)||0;
+    if(document.getElementById('partnerCode')) document.getElementById('partnerCode').value=guest.partner||'Sample Partner Hotel';
+    guest.visits = Number(guest.visits)||0;
+    guest.lifetimePoints = Number.isFinite(Number(guest.lifetimePoints)) ? Number(guest.lifetimePoints) : guest.points;
+    guest.history = Array.isArray(guest.history) ? guest.history : [];
+  }
+  const partnerProfiles={
+    'Sample Partner Hotel':{location:'Addis Ababa, Ethiopia',hours:'24 hours · sample',phone:'+251 00 000 0000',website:'www.example-hotel.com',description:'A sample hotel profile showcasing accommodation, dining and guest facilities.',cover:'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80',services:[['🍽️','Restaurant & food','Breakfast, lunch and dinner; local and international menu.','https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80'],['☕','Drinks & café','Coffee, tea, fresh juice and non-alcoholic beverages.','https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80'],['🛏️','Rooms & beds','Guest rooms, comfortable beds, private bathrooms and room service.','https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80'],['🏊','Facilities','Sample leisure and guest facilities; confirm availability with the hotel.','https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=600&q=80'],['🧖','Wellness','Spa and wellness services where offered.','https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80'],['🎉','Events & meetings','Meeting rooms and event support, subject to booking.','https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=600&q=80']]},
+    'Sample Restaurant':{location:'Addis Ababa, Ethiopia',hours:'Daily · sample hours',phone:'+251 00 000 0000',website:'www.example-restaurant.com',description:'A sample restaurant profile with dining, drinks and guest services.',cover:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80',services:[['🍲','Food & menu','Ethiopian dishes, international meals, vegetarian options and desserts.','https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80'],['🥤','Drinks','Coffee, tea, fresh juices, soft drinks and signature beverages.','https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80'],['🪑','Dining area','Indoor and outdoor seating; capacity confirmed by the restaurant.','https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80'],['🎂','Events & catering','Group dining, celebrations and catering by arrangement.','https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80']]},
+    'Sample Resort':{location:'Ethiopia',hours:'Reception 24 hours · sample',phone:'+251 00 000 0000',website:'www.example-resort.com',description:'A sample resort profile with accommodation, dining, drinks and recreation.',cover:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80',services:[['🍽️','Food & dining','Restaurant meals and local specialities.','https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80'],['🍹','Drinks','Coffee, tea, juices and refreshing beverages.','https://images.unsplash.com/photo-1513558161293-cnf?auto=format&fit=crop&w=600&q=80'],['🛏️','Accommodation','Guest rooms, beds and stay packages.','https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80'],['🌴','Recreation','Outdoor relaxation and activities, depending on location.','https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=80']]},
+    'Sample Lodge':{location:'Ethiopia',hours:'Contact lodge',phone:'+251 00 000 0000',website:'Not provided',description:'A sample lodge profile. Confirm actual facilities and services with the lodge.',cover:'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1000&q=80',services:[['🍲','Food','Local and seasonal meals where available.','https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80'],['☕','Drinks','Coffee, tea and refreshments.','https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80'],['🛏️','Beds & rooms','Lodge accommodation and sleeping facilities.','https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80']]},
+    'Sample Spa':{location:'Ethiopia',hours:'By appointment',phone:'+251 00 000 0000',website:'Not provided',description:'A sample wellness partner profile with treatment and relaxation services.',cover:'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80',services:[['🧖','Spa treatments','Wellness and relaxation treatments by appointment.','https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80'],['🥤','Refreshments','Water, tea and refreshments where offered.','https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80'],['🛏️','Relaxation facilities','Rest and relaxation areas, depending on the spa.','https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80']]}
+  };
+  function renderPartnerShowcase(name){
+    const p=partnerProfiles[name]||partnerProfiles['Sample Partner Hotel'];
+    const serviceSelect=$('servicePartnerCode'); if(serviceSelect && serviceSelect.value!==name) serviceSelect.value=name;
+    const displayName=tr(name);
+    $('businessTitle').textContent=displayName;
+    $('businessDescription').textContent=tr(p.description);
+    $('businessLocation').textContent=tr('Location: ')+tr(p.location);
+    $('businessHours').textContent=tr('Hours: ')+tr(p.hours);
+    $('businessContact').textContent=tr('Phone: ')+p.phone;
+    $('businessWebsiteDisplay').textContent=tr('Website: ')+p.website;
+    $('businessCover').src=p.cover;
+    $('businessServices').innerHTML=p.services.map(item=>`<article class="business-service"><img src="${item[3]}" alt="${escapeHTML(tr(item[1]))}" loading="lazy"><div><strong>${item[0]} ${escapeHTML(tr(item[1]))}</strong><p>${escapeHTML(tr(item[2]))}</p></div></article>`).join('');
+  }
+  $('partnerCode').addEventListener('change',()=>{
+    if(guest){guest.partner=$('partnerCode').value;safeWrite('hgk_guest',guest);renderGuest();}
+    renderPartnerShowcase($('partnerCode').value);
+  });
+  $('servicePartnerCode').addEventListener('change',()=>{
+    $('partnerCode').value=$('servicePartnerCode').value;
+    if(guest){guest.partner=$('servicePartnerCode').value;safeWrite('hgk_guest',guest);renderGuest();}
+    renderPartnerShowcase($('servicePartnerCode').value);
+  });
+  $('langEnglish').addEventListener('click',()=>applyLanguage('en'));
+  $('langAmharic').addEventListener('click',()=>applyLanguage('am'));
+  let pendingPhoto='';
+  $('guestPhoto').addEventListener('change',event=>{const file=event.target.files&&event.target.files[0];if(!file)return;if(!file.type.startsWith('image/')){toast(tr('Please choose an image file.'));return;}if(file.size>1500000){toast(tr('Please choose an image smaller than 1.5 MB.'));event.target.value='';return;}const reader=new FileReader();reader.onload=()=>{pendingPhoto=String(reader.result||'');$('memberAvatar').src=pendingPhoto;};reader.readAsDataURL(file);});
+  function currentLevel(lifetime){ return LEVELS.slice().reverse().find(level=>lifetime>=level.min)||LEVELS[0]; }
+  function escapeHTML(value){ return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char])); }
+  function renderHistory(){
+    const box=$('pointsHistory'); if(!box)return;
+    if(!guest || !guest.history.length){ box.innerHTML='<p class="muted">'+tr('No activity yet. Add a demo visit to see your points history.')+'</p>'; return; }
+    box.innerHTML=guest.history.slice(0,8).map(item=>`<div class="history-item"><div><strong>${escapeHTML(tr(item.label))}</strong><div class="muted">${escapeHTML(item.date)}</div></div><span class="${item.amount>=0?'plus':'minus'}">${item.amount>=0?'+':''}${item.amount} ${language==='am'?'ነጥብ':'pts'}</span></div>`).join('');
+  }
+  function renderGuest(){
+    const enrolled=!!guest;
+    if($('addVisit'))$('addVisit').disabled=!enrolled;
+    if($('redeem'))$('redeem').disabled=!enrolled||guest.points<SAMPLE_REWARD_COST;
+    if(!enrolled){
+      $('welcomeText').textContent=tr('Register above to create a sample profile.');
+      $('tierBadge').textContent=tr('Not enrolled');
+      $('memberBusiness').textContent=tr('No partner selected');
+      $('memberEmail').textContent=tr('No email saved'); $('memberName').textContent=tr('Your name'); $('memberAvatar').removeAttribute('src');
+      $('pointsValue').textContent='0'; $('lifetimeValue').textContent='0'; $('visitValue').textContent='0'; $('nextValue').textContent=LEVELS[1].min;
+      $('progressLabel').textContent=tr('Progress to Gold'); $('progressText').textContent=tr('Your membership progress will appear after registration.');
+      $('progressBar').style.width='0%'; $('benefitValue').textContent=tr('Join to view'); $('benefitText').textContent=tr('Your participating business will define the offers and rewards available at each level.');
+      renderHistory(); return;
+    }
+    const lifetime=guest.lifetimePoints, level=currentLevel(lifetime), levelIndex=LEVELS.findIndex(item=>item.name===level.name), next=LEVELS[levelIndex+1]||null;
+    $('welcomeText').textContent=(language==='am'?'እንኳን ደህና መጡ፣ ':'Welcome, ')+guest.name+(language==='am'?' — ይህ የሙከራ የአባልነት መለያዎ ነው።':' — this is your sample member account.');
+    $('tierBadge').textContent=level.name+(language==='am'?' አባል':' Member'); $('memberBusiness').textContent=tr(guest.partner); $('memberEmail').textContent=guest.email; $('memberName').textContent=guest.name; if(guest.photo)$('memberAvatar').src=guest.photo; renderPartnerShowcase(guest.partner);
+    $('pointsValue').textContent=guest.points; $('lifetimeValue').textContent=lifetime; $('visitValue').textContent=guest.visits;
+    $('nextValue').textContent=next?Math.max(0,next.min-lifetime):'—';
+    $('progressLabel').textContent=next?(language==='am'?'ወደ '+next.name+' ደረጃ ያለ እድገት':'Progress to '+next.name):(language==='am'?'ከፍተኛው የአባልነት ደረጃ ደርሰዋል':'Top membership level reached');
+    const base=level.min, target=next?next.min:level.min;
+    const percent=next?Math.max(0,Math.min(100,((lifetime-base)/(target-base))*100)):100;
+    $('progressBar').style.width=percent+'%';
+    $('progressText').textContent=next?(language==='am'?`${lifetime} አጠቃላይ ነጥቦች ሰብስበዋል። ${next.name} ደረጃ ለመድረስ ${Math.max(0,next.min-lifetime)} ተጨማሪ ነጥቦች ያስፈልጋሉ።`:`${lifetime} lifetime points earned. You need ${Math.max(0,next.min-lifetime)} more points to reach ${next.name}.`):(language==='am'?'ከፍተኛውን የምሳሌ የአባልነት ደረጃ ደርሰዋል።':'You have reached the highest example membership level.');
+    $('benefitValue').textContent=level.name+(language==='am'?' ጥቅም':' benefit'); $('benefitText').textContent=tr(level.benefit)+(language==='am'?' እውነተኛ ጥቅሞችና የሽልማት መውሰጃ ሁኔታዎች በአጋር ድርጅትዎ ላይ ይመሰረታሉ።':' Actual benefits and redemption conditions depend on your partner business.');
+    renderHistory();
+  }
+  $('guestForm').addEventListener('submit',event=>{
+    event.preventDefault();
+    if(!$('guestConsent').checked){toast(tr('Please confirm the demo profile consent.'));return;}
+    guest={name:$('guestName').value.trim(),email:$('guestEmail').value.trim(),photo:pendingPhoto,partner:$('partnerCode').value,points:0,lifetimePoints:0,visits:0,history:[{label:'Demo profile created',amount:0,date:new Date().toLocaleString()}]};
+    safeWrite('hgk_guest',guest); $('servicePartnerCode').value=guest.partner; renderGuest(); renderPartnerShowcase(guest.partner); toast(tr('Your sample loyalty profile has been created.'));
+  });
+  $('addVisit').addEventListener('click',()=>{
+    if(!guest)return;
+    guest.points+=POINTS_PER_VISIT; guest.lifetimePoints+=POINTS_PER_VISIT; guest.visits++;
+    guest.history.unshift({label:'Sample eligible visit',amount:POINTS_PER_VISIT,date:new Date().toLocaleString()});
+    safeWrite('hgk_guest',guest);renderGuest();toast(tr('Sample visit added: +').replace('+','+')+POINTS_PER_VISIT+(language==='am'?' ነጥቦች።':' points.'));
+  });
+  $('redeem').addEventListener('click',()=>{
+    if(!guest||guest.points<SAMPLE_REWARD_COST)return;
+    guest.points-=SAMPLE_REWARD_COST;
+    guest.history.unshift({label:'Sample reward redeemed',amount:-SAMPLE_REWARD_COST,date:new Date().toLocaleString()});
+    safeWrite('hgk_guest',guest);renderGuest();toast(language==='am'?'የምሳሌ ሽልማት ተወስዷል፦ 50 ነጥቦች ተጠቅመዋል።':'Sample reward redeemed: 50 points used.');
+  });
+  $('resetGuest').addEventListener('click',()=>{
+    guest=null;try{localStorage.removeItem('hgk_guest');}catch(e){}
+    $('guestForm').reset();pendingPhoto='';$('memberAvatar').removeAttribute('src');$('servicePartnerCode').value=$('partnerCode').value;renderGuest();renderPartnerShowcase($('servicePartnerCode').value);toast(tr('Sample loyalty profile reset.'));
+  });
+  $('servicePartnerCode').value=$('partnerCode').value;
+  renderPartnerShowcase($('servicePartnerCode').value);
+  renderGuest();
+  let savedLanguage='en';try{savedLanguage=localStorage.getItem('hgk_language')||'en';}catch(e){}
+  applyLanguage(savedLanguage);
+
+  // Detailed partner enquiry summary. The demo does not submit data to a server.
+  $('partnerForm').addEventListener('submit',event=>{
+    event.preventDefault();
+    const selectedServices=Array.from(document.querySelectorAll('input[name="services"]:checked')).map(input=>input.value);
+    if(!selectedServices.length){toast(tr('Please select at least one service.'));$('serviceChoices').scrollIntoView({behavior:'smooth',block:'center'});return;}
+    const data={
+      business:$('businessName').value.trim(),type:$('businessType').value,city:$('businessCity').value.trim(),
+      contact:$('contactName').value.trim(),role:$('contactRole').value.trim(),email:$('contactEmail').value.trim(),phone:$('contactPhone').value.trim(),
+      website:$('businessWebsite').value.trim(),services:selectedServices,monthlyGuests:$('monthlyGuests').value.trim(),quantity:$('giftQuantity').value.trim(),
+      package:$('packageLevel').value,budget:$('budget').value.trim(),guestProfile:$('guestProfile').value.trim(),giftPreferences:$('giftPreferences').value.trim(),
+      loyaltyNeeds:$('loyaltyNeeds').value.trim(),notes:$('partnerNotes').value.trim()
+    };
+    const rows=[['Business',data.business],['Business type',data.type],['Location',data.city],['Contact person',data.contact],['Position',data.role],['Email',data.email],['Phone / WhatsApp',data.phone],['Website / social',data.website],['Services requested',data.services.join(', ')],['Guests per month',data.monthlyGuests],['Estimated gifts / cards',data.quantity],['Package preference',data.package],['Estimated budget',data.budget],['Guest profile',data.guestProfile],['Gift / branding preferences',data.giftPreferences],['Loyalty requirements',data.loyaltyNeeds],['Other requirements / launch date',data.notes]];
+    const out=$('enquiryOutput');out.style.display='block';
+    out.innerHTML='<h3>'+tr('Detailed partnership enquiry summary')+'</h3><p class="muted">'+tr('Review the information below. You can copy it or print it for your records.')+'</p>'+rows.map(([label,value])=>`<p><b>${escapeHTML(tr(label))}:</b> ${escapeHTML(value||tr('Not provided'))}</p>`).join('')+'<div class="actions"><button class="btn primary" id="copyEnquiry" type="button">'+tr('Copy Summary')+'</button><button class="btn secondary" id="printEnquiry" type="button">'+tr('Print / Save PDF')+'</button></div><p class="muted">'+(language==='am'?'ይህ ማጠቃለያ በዚህ መሳሪያ ላይ ብቻ ይታያል። አልተላከም ወይም አልተጫነም።':'This summary is shown only on this device. It has not been sent or uploaded.')+'</p>';
+    const plainText='HONORED GUEST KEEPSAKES — PARTNERSHIP ENQUIRY\n'+rows.map(([label,value])=>tr(label)+': '+(value||'Not provided')).join('\n');
+    $('copyEnquiry').addEventListener('click',()=>{if(navigator.clipboard?.writeText)navigator.clipboard.writeText(plainText).then(()=>toast('Enquiry summary copied.')).catch(()=>toast('Copy unavailable; use Print / Save PDF.'));else toast('Copy unavailable; use Print / Save PDF.');});
+    $('printEnquiry').addEventListener('click',()=>window.print());
+    out.scrollIntoView({behavior:'smooth',block:'nearest'});toast(language==='am'?'ዝርዝር የጥያቄ ማጠቃለያ በዚህ መሳሪያ ላይ ተፈጥሯል።':'Detailed enquiry summary created on this device.');
+  });
+})();
+</script>
+<script>
+(()=>{const e=id=>document.getElementById('hg'+id);let mode='pre';let records=[];try{records=JSON.parse(localStorage.getItem('hgDemoRequests')||'[]')}catch(_){}if(!Array.isArray(records))records=[];
+const pre=['Hotel room','Restaurant table','Spa appointment','Event venue','Other service'];const stay=['Breakfast','Coffee / drinks','Meal','Extra towels','Room cleaning','Spa appointment','Reception assistance','Maintenance','Laundry','Transport'];
+const dept={'Hotel room':'Reception','Restaurant table':'Reception','Spa appointment':'Spa','Event venue':'Reception','Other service':'Reception','Breakfast':'Kitchen','Coffee / drinks':'Kitchen','Meal':'Kitchen','Extra towels':'Housekeeping','Room cleaning':'Housekeeping','Reception assistance':'Reception','Maintenance':'Maintenance','Laundry':'Housekeeping','Transport':'Concierge'};
+function save(){try{localStorage.setItem('hgDemoRequests',JSON.stringify(records))}catch(_){}}
+function change(m){mode=m;e('FormPanel').hidden=false;e('Desk').hidden=true;e('Title').textContent=m==='pre'?'Request a booking':'Request a service';e('Service').replaceChildren(...(m==='pre'?pre:stay).map(x=>new Option(x,x)));e('RoomLabel').hidden=m!=='stay';e('Room').required=m==='stay';e('ContactLabel').hidden=m==='stay';e('Contact').required=m==='pre';e('DateLabel').hidden=m==='stay';e('Date').required=m==='pre';e('TimeLabel').hidden=m==='stay';e('Result').textContent='';end();}
+function end(){let room=mode==='pre'&&e('Service').value==='Hotel room';e('EndLabel').hidden=!room;e('End').required=room;e('End').min=e('Date').value||'';}
+e('Service').onchange=end;e('Date').onchange=end;
+document.getElementById('preBtn').onclick=()=>change('pre');document.getElementById('stayBtn').onclick=()=>change('stay');document.getElementById('staffBtn').onclick=()=>{e('FormPanel').hidden=true;e('Desk').hidden=false;render()};
+function render(){const list=e('List');list.replaceChildren();if(!records.length){list.textContent='No demo requests yet.';return;}records.forEach((r,i)=>{const a=document.createElement('article');const p=document.createElement('p');p.textContent=r.partner+' · '+r.service+' · '+r.department+' | '+r.name+' | '+(r.room?'Room '+r.room:r.date)+' | Qty '+r.count+(r.notes?' | '+r.notes:'');a.append(p);const sel=document.createElement('select');['New','Accepted','In progress','Completed','Declined'].forEach(x=>sel.add(new Option(x,x)));sel.value=r.status;sel.onchange=()=>{r.status=sel.value;save()};a.append(sel);list.append(a)});}
+e('Form').onsubmit=ev=>{ev.preventDefault();if(mode==='pre'&&e('Service').value==='Hotel room'&&e('End').value<=e('Date').value){e('Result').textContent='Check-out must be after check-in.';return;}const r={partner:e('Partner').value,service:e('Service').value,department:dept[e('Service').value]||'Reception',name:e('Name').value,room:mode==='stay'?e('Room').value:'',date:mode==='pre'?e('Date').value:'',end:mode==='pre'&&e('Service').value==='Hotel room'?e('End').value:'',time:mode==='pre'?e('Time').value:'',contact:mode==='pre'?e('Contact').value:'',count:e('Count').value,notes:e('Notes').value,status:'New'};records.unshift(r);save();e('Result').textContent='Demo request saved locally. Awaiting staff review. Open Demo staff desk to try updating its status.';};change('pre');
+})();</script><script>
+(()=>{const $=id=>document.getElementById(id);let requests=[];try{requests=JSON.parse(localStorage.getItem('hgCheckoutRequests')||'[]')}catch(_){}if(!Array.isArray(requests))requests=[];let current=null;
+const save=()=>{try{localStorage.setItem('hgCheckoutRequests',JSON.stringify(requests));return true}catch(_){return false}};
+const prices={'Breakfast':350,'Coffee / drinks':150,'Meal':600,'Extra towels':0,'Room cleaning':0,'Spa appointment':1200,'Laundry':250,'Transport':500};
+function bill(){const partner=$('coPartner').value,room=$('coRoom').value.trim();if(!room)return;let lines=[['Accommodation (sample)',8000]];let orders=[];try{orders=JSON.parse(localStorage.getItem('hgDemoRequests')||'[]')}catch(_){}if(Array.isArray(orders))orders.filter(r=>r.partner===partner&&r.room===room&&r.status==='Completed'&&Object.prototype.hasOwnProperty.call(prices,r.service)).forEach(r=>lines.push([r.service+' × '+(Number(r.count)||1),prices[r.service]*(Number(r.count)||1)]));let total=lines.reduce((a,b)=>a+b[1],0);current={partner,room,total,lines};$('coLines').replaceChildren();lines.forEach(([name,amount])=>{let p=document.createElement('p');p.textContent=name+' — '+amount.toLocaleString()+' ETB';$('coLines').append(p)});$('coTotal').textContent='Total: '+total.toLocaleString()+' ETB';$('coBill').hidden=false;$('coResult').textContent='';}
+$('checkoutBtn').onclick=()=>{$('hgFormPanel').hidden=true;$('hgDesk').hidden=true;$('checkoutPanel').hidden=false;$('coBill').hidden=true;};['preBtn','stayBtn','staffBtn'].forEach(id=>$(id).addEventListener('click',()=>{$('checkoutPanel').hidden=true}));$('checkoutForm').onsubmit=e=>{e.preventDefault();bill()};['coRoom','coPartner'].forEach(id=>$(id).addEventListener('input',()=>{current=null;$('coBill').hidden=true}));
+function send(kind){if(!current)return;let r={...current,kind,note:$('coNote').value,status:'New',time:new Date().toLocaleString()};requests.unshift(r);let ok=save();$('coResult').textContent=(ok?'Saved on this device. ':'Saved for this session only. ')+(kind==='Review'?'Reception review requested.':'Checkout requested; awaiting reception verification.')+' Open Demo staff desk to view.';current=null;$('coConfirm').disabled=true;$('coReview').disabled=true;}
+$('coReview').onclick=()=>send('Review');$('coConfirm').onclick=()=>send('Checkout');$('checkoutForm').addEventListener('submit',()=>{$('coConfirm').disabled=false;$('coReview').disabled=false});
+const desk=$('hgDesk');let panel=document.createElement('section');panel.innerHTML='<h3>Checkout &amp; bill reviews</h3><p>Local demo only. Verify payment separately before completing checkout.</p><div id="coStaffList"></div>';desk.append(panel);function render(){let list=$('coStaffList');list.replaceChildren();if(!requests.length){list.textContent='No checkout requests yet.';return;}requests.forEach(r=>{let a=document.createElement('article'),p=document.createElement('p'),sel=document.createElement('select');p.textContent=r.partner+' · Room '+r.room+' · '+r.kind+' · '+r.total.toLocaleString()+' ETB'+(r.note?' · '+r.note:'');['New','Under review','Completed'].forEach(x=>sel.add(new Option(x,x)));sel.value=r.status;sel.onchange=()=>{r.status=sel.value;save()};a.append(p,sel);list.append(a)})} $('staffBtn').addEventListener('click',render);})();
+</script></body>
+</html>
